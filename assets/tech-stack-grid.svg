@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 284" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="stackCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11161F"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="hdrSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="sc1"><rect x="1" y="1" width="354" height="282" rx="12"/></clipPath>
+    <clipPath id="sc2"><rect x="373" y="1" width="354" height="282" rx="12"/></clipPath>
+    <clipPath id="sc3"><rect x="745" y="1" width="354" height="282" rx="12"/></clipPath>
+  </defs>
+
+  <!-- ═══ COLUMN 1: AI, LLMS & AGENTS ═══ -->
+  <g clip-path="url(#sc1)">
+    <rect x="1" y="1" width="354" height="282" rx="12" fill="url(#stackCardBg)"/>
+    <rect x="-120" y="1" width="120" height="48" fill="url(#hdrSweep)">
+      <animate attributeName="x" values="-120;420" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="354" height="282" rx="12" stroke="#262D3A" stroke-width="1"/>
+  <circle cx="24" cy="28" r="3.5" fill="#93C5FD">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="37" y="32" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#93C5FD">01 · AI, LLMS &amp; AGENTS</text>
+  <line x1="20" y1="48" x2="336" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Pills Col 1 (2x4 + 1 Spec Pill = 5 aligned rows) -->
+  <g font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">
+    <rect x="20" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="35" cy="80" r="2.6" fill="#93C5FD"/><text x="46" y="84">Python</text>
+    <rect x="184" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="199" cy="80" r="2.6" fill="#93C5FD"/><text x="210" y="84">PyTorch</text>
+
+    <rect x="20" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="35" cy="122" r="2.6" fill="#A5B4FC"/><text x="46" y="126">TensorFlow</text>
+    <rect x="184" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="199" cy="122" r="2.6" fill="#6EE7B7"/><text x="210" y="126">LangChain</text>
+
+    <rect x="20" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="35" cy="164" r="2.6" fill="#A5B4FC"/><text x="46" y="168">LangGraph</text>
+    <rect x="184" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="199" cy="164" r="2.6" fill="#FDE68A"/><text x="210" y="168">HuggingFace</text>
+
+    <rect x="20" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="35" cy="206" r="2.6" fill="#93C5FD"/><text x="46" y="210">vLLM</text>
+    <rect x="184" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="199" cy="206" r="2.6" fill="#6EE7B7"/><text x="210" y="210">Groq · Gemini</text>
+
+    <rect x="20" y="232" width="316" height="32" rx="7" fill="#0F172A" stroke="#2D3B52"/>
+    <text x="178" y="252" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#93C5FD">Agentic State Graphs · Safety Guardrails</text>
+  </g>
+
+  <!-- ═══ COLUMN 2: RETRIEVAL, GRAPHS & DATA ═══ -->
+  <g clip-path="url(#sc2)">
+    <rect x="373" y="1" width="354" height="282" rx="12" fill="url(#stackCardBg)"/>
+    <rect x="252" y="1" width="120" height="48" fill="url(#hdrSweep)">
+      <animate attributeName="x" values="252;792" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="373" y="1" width="354" height="282" rx="12" stroke="#262D3A" stroke-width="1"/>
+  <circle cx="396" cy="28" r="3.5" fill="#6EE7B7">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="409" y="32" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#6EE7B7">02 · RETRIEVAL &amp; DATA</text>
+  <line x1="392" y1="48" x2="708" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <g font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">
+    <rect x="392" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="407" cy="80" r="2.6" fill="#6EE7B7"/><text x="418" y="84">Pinecone</text>
+    <rect x="556" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="571" cy="80" r="2.6" fill="#93C5FD"/><text x="582" y="84">FAISS</text>
+
+    <rect x="392" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="407" cy="122" r="2.6" fill="#93C5FD"/><text x="418" y="126">Neo4j</text>
+    <rect x="556" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="571" cy="122" r="2.6" fill="#93C5FD"/><text x="582" y="126">PostgreSQL</text>
+
+    <rect x="392" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="407" cy="164" r="2.6" fill="#FCA5A5"/><text x="418" y="168">Redis</text>
+    <rect x="556" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="571" cy="164" r="2.6" fill="#93C5FD"/><text x="582" y="168">SQLite</text>
+
+    <rect x="392" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="407" cy="206" r="2.6" fill="#A5B4FC"/><text x="418" y="210">Pandas</text>
+    <rect x="556" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="571" cy="206" r="2.6" fill="#93C5FD"/><text x="582" y="210">NumPy</text>
+
+    <rect x="392" y="232" width="316" height="32" rx="7" fill="#0F172A" stroke="#2D3B52"/>
+    <text x="550" y="252" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#6EE7B7">Hybrid GraphRAG · Semantic Caching</text>
+  </g>
+
+  <!-- ═══ COLUMN 3: SERVING, CLOUD & LLMOPS ═══ -->
+  <g clip-path="url(#sc3)">
+    <rect x="745" y="1" width="354" height="282" rx="12" fill="url(#stackCardBg)"/>
+    <rect x="624" y="1" width="120" height="48" fill="url(#hdrSweep)">
+      <animate attributeName="x" values="624;1164" dur="6s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="745" y="1" width="354" height="282" rx="12" stroke="#262D3A" stroke-width="1"/>
+  <circle cx="768" cy="28" r="3.5" fill="#A5B4FC">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="781" y="32" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#A5B4FC">03 · SERVING &amp; LLMOPS</text>
+  <line x1="764" y1="48" x2="1080" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <g font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">
+    <rect x="764" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="779" cy="80" r="2.6" fill="#6EE7B7"/><text x="790" y="84">FastAPI</text>
+    <rect x="928" y="64" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="943" cy="80" r="2.6" fill="#E2E8F0"/><text x="954" y="84">Flask</text>
+
+    <rect x="764" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="779" cy="122" r="2.6" fill="#FCA5A5"/><text x="790" y="126">Streamlit</text>
+    <rect x="928" y="106" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="943" cy="122" r="2.6" fill="#93C5FD"/><text x="954" y="126">Kubernetes</text>
+
+    <rect x="764" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="779" cy="164" r="2.6" fill="#93C5FD"/><text x="790" y="168">Docker</text>
+    <rect x="928" y="148" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="943" cy="164" r="2.6" fill="#A5B4FC"/><text x="954" y="168">Helm</text>
+
+    <rect x="764" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="779" cy="206" r="2.6" fill="#FDE68A"/><text x="790" y="210">AWS (EC2/ECR)</text>
+    <rect x="928" y="190" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="943" cy="206" r="2.6" fill="#93C5FD"/><text x="954" y="210">GitHub Actions</text>
+
+    <rect x="764" y="232" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="779" cy="248" r="2.6" fill="#FDBA74"/><text x="790" y="252">Prometheus</text>
+    <rect x="928" y="232" width="152" height="32" rx="7" fill="#161D2B" stroke="#262D3A"/><circle cx="943" cy="248" r="2.6" fill="#FDBA74"/><text x="954" y="252">Grafana</text>
+  </g>
+</svg>

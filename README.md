@@ -218,7 +218,7 @@ flowchart LR
 
 <img width="100%" src="./assets/divider-minimal.svg" alt="Animated Divider"/>
 
-<!-- ═══════════════════ TECHNICAL STACK (OBSIDIAN & GLACIER) ═══════════════════ -->
+<!-- ═══════════════════ TECHNICAL STACK (ANIMATED MARQUEE + BENTO MATRIX) ═══════════════════ -->
 
 <div align="center">
 
@@ -226,38 +226,11 @@ flowchart LR
 
 <br/>
 
-**AI · LLMs · Agents**
+<img width="100%" src="./assets/tech-marquee.svg" alt="Scrolling Tech Stack Marquee"/>
 
-![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=93C5FD)
-![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=for-the-badge&logo=pytorch&logoColor=93C5FD)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1E293B?style=for-the-badge&logo=tensorflow&logoColor=A5B4FC)
-![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=6EE7B7)
-![LangGraph](https://img.shields.io/badge/LangGraph-1E293B?style=for-the-badge&logo=chainlink&logoColor=A5B4FC)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-1E293B?style=for-the-badge&logo=huggingface&logoColor=FDE68A)
-![vLLM](https://img.shields.io/badge/vLLM-1E293B?style=for-the-badge&logoColor=93C5FD)
-![Groq](https://img.shields.io/badge/Groq-1E293B?style=for-the-badge&logoColor=6EE7B7)
+<br/><br/>
 
-**Retrieval · Graphs · Storage**
-
-![Pinecone](https://img.shields.io/badge/Pinecone-1E293B?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge)
-![Neo4j](https://img.shields.io/badge/Neo4j-1E293B?style=for-the-badge&logo=neo4j&logoColor=93C5FD)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=93C5FD)
-![Redis](https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&logo=redis&logoColor=FCA5A5)
-![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=for-the-badge&logo=sqlite&logoColor=93C5FD)
-
-**Serving · Cloud · Observability**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&logo=fastapi&logoColor=6EE7B7)
-![Flask](https://img.shields.io/badge/Flask-1E293B?style=for-the-badge&logo=flask&logoColor=E2E8F0)
-![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FCA5A5)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1E293B?style=for-the-badge&logo=kubernetes&logoColor=93C5FD)
-![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=93C5FD)
-![Helm](https://img.shields.io/badge/Helm-1E293B?style=for-the-badge&logo=helm&logoColor=A5B4FC)
-![AWS](https://img.shields.io/badge/AWS-1E293B?style=for-the-badge&logo=amazonaws&logoColor=FDE68A)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=93C5FD)
-![Prometheus](https://img.shields.io/badge/Prometheus-1E293B?style=for-the-badge&logo=prometheus&logoColor=FDBA74)
-![Grafana](https://img.shields.io/badge/Grafana-1E293B?style=for-the-badge&logo=grafana&logoColor=FDBA74)
+<img width="100%" src="./assets/tech-stack-grid.svg" alt="AI, Retrieval & LLMOps Stack Matrix"/>
 
 </div>
 
@@ -265,7 +238,7 @@ flowchart LR
 
 <img width="100%" src="./assets/divider-minimal.svg" alt="Animated Divider"/>
 
-<!-- ═══════════════════ EDUCATION & CREDENTIALS ═══════════════════ -->
+<!-- ═══════════════════ EDUCATION & CREDENTIALS (ANIMATED BENTO SHOWCASE) ═══════════════════ -->
 
 <div align="center">
 
@@ -273,14 +246,20 @@ flowchart LR
 
 <br/>
 
-| Credential | Institution / Issuer | Details |
-|:---|:---|:---|
-| **BCA — Computer Applications** | Vivekananda Institute of Professional Studies (VIPS), Delhi | `2023 – 2026` · `7.4 / 10 GPA` |
-| **OCI 2025 Certified Generative AI Professional** | Oracle | `OC7582375` |
-| **Ultimate RAG Bootcamp (Traditional → Agentic)** | Krish Naik | Cloud Deployment & Agentic RAG |
-| **100 Days of Code: Python Pro Bootcamp** | Angela Yu · Udemy | Full-Stack & Automation |
+<img width="100%" src="./assets/credentials-showcase.svg" alt="Education & Credentials Showcase"/>
 
 </div>
+
+<details>
+<summary><code>ID</code> &nbsp;<strong>Verify &amp; Copy Credential Details</strong></summary>
+<br/>
+
+- **Degree**: Bachelor of Computer Applications (BCA) — Vivekananda Institute of Professional Studies (VIPS), Delhi (`2023 – 2026`, GPA: `7.4 / 10`)
+- **Oracle**: OCI 2025 Certified Generative AI Professional — Credential ID: `OC7582375`
+- **Krish Naik**: Ultimate RAG Bootcamp (Traditional to Agentic Systems + Cloud Deployment)
+- **Udemy**: 100 Days of Code: The Complete Python Pro Bootcamp (Angela Yu)
+
+</details>
 
 <br/>
 

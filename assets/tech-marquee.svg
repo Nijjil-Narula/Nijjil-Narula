@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 54" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="mqFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0E14" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mqFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0E14" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="mqClip">
+      <rect x="1" y="1" width="1098" height="52" rx="12"/>
+    </clipPath>
+
+    <g id="mqTrack">
+      <!-- 12 items x 145px stride = 1740px total width -->
+      <rect x="10" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="27" cy="27" r="3" fill="#93C5FD"/>
+      <text x="80" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Python</text>
+
+      <rect x="155" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="172" cy="27" r="3" fill="#A5B4FC"/>
+      <text x="225" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">LangGraph</text>
+
+      <rect x="300" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="317" cy="27" r="3" fill="#6EE7B7"/>
+      <text x="370" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">PyTorch</text>
+
+      <rect x="445" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="462" cy="27" r="3" fill="#93C5FD"/>
+      <text x="515" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">vLLM</text>
+
+      <rect x="590" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="607" cy="27" r="3" fill="#6EE7B7"/>
+      <text x="660" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Pinecone</text>
+
+      <rect x="735" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="752" cy="27" r="3" fill="#93C5FD"/>
+      <text x="805" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Neo4j</text>
+
+      <rect x="880" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="897" cy="27" r="3" fill="#A5B4FC"/>
+      <text x="950" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">FAISS</text>
+
+      <rect x="1025" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="1042" cy="27" r="3" fill="#6EE7B7"/>
+      <text x="1095" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">FastAPI</text>
+
+      <rect x="1170" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="1187" cy="27" r="3" fill="#93C5FD"/>
+      <text x="1240" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Kubernetes</text>
+
+      <rect x="1315" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="1332" cy="27" r="3" fill="#A5B4FC"/>
+      <text x="1385" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Docker</text>
+
+      <rect x="1460" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="1477" cy="27" r="3" fill="#6EE7B7"/>
+      <text x="1530" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Redis</text>
+
+      <rect x="1605" y="12" width="130" height="30" rx="15" fill="#11161F" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="1622" cy="27" r="3" fill="#93C5FD"/>
+      <text x="1675" y="31" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">Prometheus</text>
+    </g>
+  </defs>
+
+  <g clip-path="url(#mqClip)">
+    <rect width="1100" height="54" fill="#0B0E14"/>
+
+    <!-- Seamless Infinite Scrolling Track -->
+    <g>
+      <use href="#mqTrack" x="0"/>
+      <use href="#mqTrack" x="1740"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; -1740,0" dur="30s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Soft Edge Vignettes -->
+    <rect x="0" y="0" width="90" height="54" fill="url(#mqFadeL)"/>
+    <rect x="1010" y="0" width="90" height="54" fill="url(#mqFadeR)"/>
+  </g>
+
+  <rect x="1" y="1" width="1098" height="52" rx="12" stroke="#262D3A" stroke-width="1"/>
+</svg>
