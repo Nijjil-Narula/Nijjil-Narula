@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Matte Obsidian Canvas -->
+    <linearGradient id="minBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#0F141D"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <!-- Soft Breathing Ambient Mist (No Neon) -->
+    <radialGradient id="mistIce" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.13"/>
+      <stop offset="55%" stop-color="#93C5FD" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mistSilver" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#CBD5E1" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Platinum Sheen for Typography -->
+    <linearGradient id="titleSilk" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="35%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="65%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="11s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Subtle Hairline Border -->
+    <linearGradient id="hairBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Fine Architectural Dot Grid -->
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.7" fill="#475569" fill-opacity="0.32"/>
+    </pattern>
+
+    <!-- Clip Path -->
+    <clipPath id="minClip">
+      <rect x="1.5" y="1.5" width="1197" height="297" rx="16"/>
+    </clipPath>
+
+    <!-- Delicate Flowing Signal Curves -->
+    <path id="curveLeft" d="M 60 220 C 160 150, 220 90, 350 110"/>
+    <path id="curveRight" d="M 1140 80 C 1030 150, 960 210, 840 190"/>
+  </defs>
+
+  <g clip-path="url(#minClip)">
+    <!-- Base -->
+    <rect width="1200" height="300" fill="url(#minBg)"/>
+
+    <!-- Calm Drifting Mist Pools -->
+    <ellipse cx="340" cy="120" rx="420" ry="220" fill="url(#mistIce)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 140,35; -30,15; 0,0" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="860" cy="190" rx="400" ry="210" fill="url(#mistSilver)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -130,-30; 40,20; 0,0" dur="26s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Architectural Dot Matrix -->
+    <rect width="1200" height="300" fill="url(#dotGrid)"/>
+
+    <!-- Slowly Rotating Concentric Vector Rings (Center Ambient) -->
+    <g transform="translate(600, 150)">
+      <circle r="195" stroke="#334155" stroke-width="0.7" stroke-opacity="0.45" stroke-dasharray="6 10">
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="90s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="245" stroke="#475569" stroke-width="0.6" stroke-opacity="0.30" stroke-dasharray="2 14">
+        <animateTransform attributeName="transform" type="rotate" values="360;0" dur="120s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Delicate Flow Curves & Whisper-Quiet Traveling Light Sparks -->
+    <use href="#curveLeft" stroke="#475569" stroke-width="0.8" stroke-opacity="0.45"/>
+    <use href="#curveRight" stroke="#475569" stroke-width="0.8" stroke-opacity="0.45"/>
+
+    <circle r="2.2" fill="#93C5FD" fill-opacity="0.85">
+      <animateMotion dur="6.5s" repeatCount="indefinite">
+        <mpath href="#curveLeft"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.2" fill="#E2E8F0" fill-opacity="0.8">
+      <animateMotion dur="7.5s" repeatCount="indefinite">
+        <mpath href="#curveRight"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Minimalist Breathing Anchor Nodes -->
+    <circle cx="60" cy="220" r="2.5" fill="#64748B">
+      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="110" r="2.5" fill="#93C5FD" fill-opacity="0.7">
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="80" r="2.5" fill="#64748B">
+      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="840" cy="190" r="2.5" fill="#CBD5E1" fill-opacity="0.7">
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Minimalist Status Pill -->
+    <g font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+      <rect x="445" y="42" width="310" height="24" rx="12" fill="#11161F" fill-opacity="0.85" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="465" cy="54" r="3.2" fill="#6EE7B7">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="608" y="58" text-anchor="middle" fill="#94A3B8">DELHI, IN  ·  OPEN TO ROLES</text>
+    </g>
+
+    <!-- Editorial Hero Typography -->
+    <text x="600" y="150" text-anchor="middle"
+          font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif"
+          font-size="56" font-weight="600" letter-spacing="8"
+          fill="url(#titleSilk)">
+      NIJJIL NARULA
+    </text>
+
+    <!-- Clean Hairline Rule -->
+    <line x1="470" y1="176" x2="730" y2="176" stroke="#334155" stroke-width="1"/>
+
+    <!-- Refined Monospace Subtitle -->
+    <text x="600" y="206" text-anchor="middle"
+          font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="14" font-weight="500" letter-spacing="2.4" fill="#CBD5E1">
+      AI / ML ENGINEER  ·  RAG &amp; GRAPHRAG  ·  LLMOPS
+    </text>
+
+    <!-- Understated Tagline -->
+    <text x="600" y="246" text-anchor="middle"
+          font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif"
+          font-size="13.5" font-weight="400" letter-spacing="0.6" fill="#64748B">
+      Building grounded retrieval systems and resilient inference infrastructure.
+    </text>
+  </g>
+
+  <!-- Hairline Frame -->
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="16" stroke="url(#hairBorder)" stroke-width="1"/>
+</svg>
