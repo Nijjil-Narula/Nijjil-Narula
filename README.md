@@ -1,127 +1,228 @@
 <div align="center">
 
-<!-- ═══════════════════ ANIMATED WAVE HEADER ═══════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nijjil%20Narula&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Engineer%20%E2%80%A2%20RAG%20Architect%20%E2%80%A2%20LLMOps&descAlignY=54&descSize=18"/>
+<!-- ═══════════════════ ANIMATED MOVING NEURAL-AURORA HERO ═══════════════════ -->
+<img width="100%" src="./assets/hero-neural.svg" alt="Nijjil Narula — AI/ML Engineer Animated Neural Aurora Banner"/>
 
-<!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=700&lines=🤖+Building+Production+RAG+%26+GraphRAG+Systems;🧠+LangGraph+Agentic+AI+Architect;⚡+vLLM+%2B+Kubernetes+%2B+LLMOps+Engineer;🔥+Turning+Data+into+Autonomous+Intelligence;🚀+Groq+%7C+Gemini+%7C+OpenAI+%7C+Pinecone+%7C+Neo4j" alt="Typing SVG" />
+<br/><br/>
+
+<!-- ═══════════════════ DYNAMIC TYPING STREAM ═══════════════════ -->
+<a href="https://github.com/Nijjil-Narula">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=760&lines=Building+Production+RAG+%26+GraphRAG+Pipelines;Orchestrating+Multi-Agent+LangGraph+Workflows;Serving+High-Throughput+vLLM+on+Kubernetes;Shipping+Grounded%2C+Guardrailed+Enterprise+AI" alt="Dynamic Role Typing Animation" />
 </a>
 
 <br/>
 
-<!-- ═══════════════════ BADGES ROW ═══════════════════ -->
+<!-- ═══════════════════ INTERACTIVE SOCIAL & TELEMETRY BADGES ═══════════════════ -->
 <p>
   <a href="https://linkedin.com/in/nijjil-narula">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00F5D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090D16" alt="LinkedIn"/>
   </a>
   <a href="mailto:nijjilnarulas@outlook.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-nijjilnarulas%40outlook.com-8B5CF6?style=for-the-badge&logo=microsoft-outlook&logoColor=white&labelColor=090D16" alt="Email"/>
   </a>
-  <a href="https://github.com/Nijjil-Narula">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/Nijjil-Narula?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-FF2A85?style=for-the-badge&logo=github&logoColor=white&labelColor=090D16" alt="GitHub Repos"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Nijjil-Narula&style=for-the-badge&color=blueviolet&label=Profile+Views"/>
-  <img src="https://img.shields.io/github/followers/Nijjil-Narula?style=for-the-badge&logo=github&logoColor=white&color=ff69b4&label=Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=Nijjil-Narula&style=for-the-badge&color=00F5D4&labelColor=090D16&label=VIEWS" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Nijjil-Narula?style=for-the-badge&logo=github&logoColor=white&color=FF2A85&labelColor=090D16&label=FOLLOWERS" alt="Followers"/>
 </p>
 
 </div>
 
-<br/>
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- ═══════════════════ ABOUT + INTERACTIVE TERMINAL ═══════════════════ -->
 
-<table align="center" border="0">
+<table align="center" width="100%">
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="top">
 
-### 👾 About Me
+### ⚡ `whoami` — System Profile
 
 ```python
 class NijjilNarula:
-    name     = "Nijjil Narula"
-    role     = "AI/ML Engineer"
-    location = "Delhi, India 🇮🇳"
-    open_to  = "Full-time Roles · Remote OK"
+    role      = "AI/ML Engineer · RAG & GraphRAG Architect"
+    location  = "Delhi, India 🇮🇳  (Open to Remote)"
+    status    = "🟢 Seeking Full-Time AI/ML · GenAI · LLMOps Roles"
 
-    stack = {
-        "agentic_ai"  : ["LangGraph", "LangChain", "vLLM"],
-        "rag_systems" : ["Pinecone", "FAISS", "Neo4j"],
-        "llms"        : ["Groq LLaMA", "Gemini", "GPT"],
-        "mlops"       : ["Kubernetes", "Docker", "Helm"],
-        "observability": ["Prometheus", "Grafana", "LangSmith"],
+    core_stack = {
+        "agents"   : ["LangGraph", "LangChain", "Tool Calling"],
+        "retrieval": ["Pinecone", "FAISS", "Neo4j GraphRAG"],
+        "serving"  : ["vLLM", "Groq LLaMA 3.3", "Gemini", "FastAPI"],
+        "infra"    : ["Kubernetes", "Docker", "Helm", "AWS"],
+        "guardrails": ["Prompt-Injection Clf", "PII Masking", "LangSmith"],
     }
 
-    fun_fact = "I turn unstructured chaos → knowledge graphs 🕸️"
+    mission = "Unstructured data → Grounded, autonomous intelligence"
 ```
 
 </td>
-<td width="45%" valign="top" align="center">
+<td width="42%" valign="top" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="265" alt="Coding Animation"/>
 
-> 🎯 **Open to Opportunities**
-> AI/ML · GenAI · LLMOps roles
-> Delhi, India · Remote Welcome
+<br/><br/>
+
+> **🎯 Currently Open To**
+> Full-time **AI/ML · GenAI · LLMOps** roles
+> Building live AI products with high ownership
 
 </td>
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- ═══════════════════ INTERACTIVE PROFILE CLI DRAWERS ═══════════════════ -->
 
+### 💻 Interactive Profile CLI *(click any command to run)*
+
+<details>
+<summary><code>$ nijjil --why-hire</code> &nbsp;—&nbsp; <strong>What sets my engineering apart</strong></summary>
 <br/>
+
+```text
+> End-to-End Ownership: From fine-tuning Bi-Encoders (0.91 NDCG@10) to Helm K8s deploys.
+> Zero-Hallucination Mindset: Deterministic command verification, fallback guards, PII masking.
+> Production Speed: Redis single-flight semantic caching + sub-200ms p95 FAISS retrieval.
+> Multi-Hop Reasoning: Hybrid Neo4j Knowledge Graphs + Pinecone pipelines (+35% precision).
+```
+
+</details>
+
+<details>
+<summary><code>$ nijjil --focus-2026</code> &nbsp;—&nbsp; <strong>Active R&amp;D &amp; Focus Areas</strong></summary>
+<br/>
+
+| Track | Focus |
+|:---|:---|
+| 🧠 **Agentic AI** | Deterministic LangGraph state graphs, autonomous tool-calling, memory-backed coordination |
+| 🕸️ **GraphRAG** | Hybrid Neo4j + Pinecone multi-hop reasoning with Cross-Encoder reranking |
+| ⚡ **LLMOps** | vLLM (PagedAttention) on Kubernetes, semantic caching, prompt-injection guardrails |
+
+</details>
+
+<details>
+<summary><code>$ nijjil --target-roles</code> &nbsp;—&nbsp; <strong>Roles I'm Looking For</strong></summary>
+<br/>
+
+- 🧠 **Agentic AI Engineer** — LangGraph orchestration, tool-calling workflows, stateful multi-agent systems
+- 🔍 **RAG Systems Engineer** — Hybrid FAISS/Pinecone + Neo4j GraphRAG, Bi-Encoder fine-tuning, reranking
+- ☁️ **LLMOps Engineer** — vLLM serving, Kubernetes/Docker/Helm deployments, Prometheus/Grafana observability
+- 🏢 **GenAI Platform Engineer** — FastAPI microservices, Redis semantic caching, safety & PII guardrails
+
+</details>
+
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
+
+<!-- ═══════════════════ LIVE GITHUB ANALYTICS (VERIFIED WORKING) ═══════════════════ -->
 
 <div align="center">
 
-### 🏆 GitHub Trophies
+### 📊 Live Telemetry & Activity
 
-<img src="https://github-profile-trophy.vercel.app/?username=Nijjil-Narula&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Nijjil-Narula&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=F97316&text_color=E2E8F0&rank_icon=percentile&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nijjil-Narula&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E2E8F0&langs_count=8" width="49%" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nijjil-Narula&theme=aura_dark" width="96%" alt="Profile Summary & Contribution Timeline"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nijjil-Narula&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=F97316&currStreakLabel=A855F7&sideLabels=E2E8F0&dates=6B7280" width="70%" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Nijjil-Narula&show_icons=true&hide_border=false&bg_color=090D16&title_color=00F5D4&icon_color=FF2A85&text_color=E2E8F0&border_color=7C3AED" width="48%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nijjil-Narula&layout=compact&hide_border=false&bg_color=090D16&title_color=00F5D4&text_color=E2E8F0&border_color=7C3AED&langs_count=8" width="48%" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nijjil-Narula&hide_border=false&background=090D16&border=7C3AED&ring=00F5D4&fire=FF2A85&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=00F5D4&sideLabels=A855F7&dates=94A3B8" width="48%" alt="GitHub Streak"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nijjil-Narula&theme=aura_dark&utcOffset=5.5" width="48%" alt="Productive Time (IST)"/>
 
 </div>
 
-<br/>
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
+
+<!-- ═══════════════════ FEATURED PROJECTS (CLICKABLE LIVE CARDS) ═══════════════════ -->
 
 <div align="center">
 
-### 📈 Contribution Graph
+### 🚀 Featured Projects *(click any card to inspect)*
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nijjil-Narula&bg_color=0D1117&color=A855F7&line=F97316&point=EC4899&area=true&area_color=A855F7&hide_border=true&custom_title=Nijjil's%20Contribution%20Timeline" width="98%" alt="Activity Graph"/>
+<a href="https://github.com/Nijjil-Narula/Healix-AI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=Healix-AI&bg_color=090D16&title_color=00F5D4&icon_color=FF2A85&text_color=E2E8F0&border_color=7C3AED" width="48%" alt="Healix-AI"/>
+</a>
+<a href="https://github.com/Nijjil-Narula/incident-copilot">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=incident-copilot&bg_color=090D16&title_color=00F5D4&icon_color=FF2A85&text_color=E2E8F0&border_color=7C3AED" width="48%" alt="Incident Copilot"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Nijjil-Narula/KAVACH-RAG">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=KAVACH-RAG&bg_color=090D16&title_color=00F5D4&icon_color=FF2A85&text_color=E2E8F0&border_color=7C3AED" width="48%" alt="KAVACH-RAG"/>
+</a>
+<a href="https://github.com/Nijjil-Narula/offer-desk">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=offer-desk&bg_color=090D16&title_color=00F5D4&icon_color=FF2A85&text_color=E2E8F0&border_color=7C3AED" width="48%" alt="Offer Desk"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Nijjil-Narula/Domain-Specific-Semantic-Search---Document-Ranking-Engine">
+  <img src="https://img.shields.io/badge/🔍_Also_Check_Out-Semantic_Search_%26_Document_Ranking_Engine_(0.91_NDCG%4010)-8B5CF6?style=for-the-badge&labelColor=090D16" alt="Semantic Search Engine"/>
+</a>
 
 </div>
 
 <br/>
 
-<div align="center">
+<!-- ═══════════════════ INTERACTIVE MERMAID ARCHITECTURE BLUEPRINTS ═══════════════════ -->
 
-### 🐍 Contributions Snake
+### 🏗️ Interactive Architecture Blueprints *(expand to pan & zoom)*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake.svg">
-  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-
-</div>
-
+<details>
+<summary>🚨 &nbsp;<strong>Incident Copilot</strong> &nbsp;—&nbsp; 4-Layer Grounded Post-Mortem &amp; Command Guardrail Pipeline</summary>
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+```mermaid
+flowchart LR
+    A["Runbooks (.md / .txt / .pdf)"] --> B["Section-Aware Chunker + FAISS"]
+    Q["Incident Query"] --> C{"Redis SHA-256 Cache"}
+    C -- "Hit" --> R["Grounded Post-Mortem"]
+    C -- "Miss" --> B
+    B --> D["Gemini 3.5 Flash + LangSmith"]
+    D --> E["Whole-Command Verification Guardrail"]
+    E -- "Verified" --> R
+    E -- "Unverified" --> F["Auto-Redacted + Caution Badge"] --> R
+```
+
+- **Stack**: FastAPI · Streamlit · PostgreSQL (async SQLAlchemy) · Redis single-flight cache · FAISS · Gemini 3.5 Flash · LangSmith · Docker Compose
+
+</details>
+
+<details>
+<summary>🏥 &nbsp;<strong>Healix-AI</strong> &nbsp;—&nbsp; Privacy-Preserving Stateless Clinical RAG on AWS</summary>
+<br/>
+
+```mermaid
+flowchart LR
+    U["Client UI + localStorage Vault"] -->|"Payload History"| F["Stateless Flask API (:8080)"]
+    F --> E["all-MiniLM-L6-v2 (384-dim)"]
+    E --> P["Pinecone Serverless (AWS us-east-1)"]
+    P -->|"Top-k Clinical Chunks"| L["Groq LLaMA 3.3-70b"]
+    L --> G{"Hallucination Guard"}
+    G -- "Grounded" --> U
+    G -- "Out of Context" --> FB["Fixed Safe Fallback"] --> U
+```
+
+- **Deployment**: Docker · AWS ECR · AWS EC2 · GitHub Actions CI/CD on `main`
+
+</details>
+
+<details>
+<summary>🕸️ &nbsp;<strong>Production GraphRAG &amp; vLLM Serving</strong> &nbsp;—&nbsp; Multi-Hop Reasoning at Scale</summary>
+<br/>
+
+- 🚀 **High-Concurrency LLM Infra**: Kubernetes AI gateways serving open-source LLMs via **vLLM (PagedAttention)** with SLA-aware load balancing, Redis semantic caching, PyTorch prompt-injection classifiers, PII masking, and **Prometheus/Grafana** telemetry (**12+ zero-downtime Helm releases/week**).
+- 🕸️ **Multi-Hop GraphRAG**: Hybrid **Neo4j Knowledge Graphs** + **Pinecone** orchestrated via **LangGraph**, extracting **8,500+ triples** from **1,200+ PDF pages** (**+35% multi-step precision**).
+- ⚡ **Sub-200ms Retrieval**: Fine-tuned **Bi-Encoders** (**0.91 NDCG@10**) + memory-mapped **FAISS** + **Cross-Encoder rerankers** (**42% latency reduction**, **sub-200ms p95** over **500K+ docs**).
+
+</details>
+
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
+
+<!-- ═══════════════════ TECH ARSENAL (CYBER-AURORA PALETTE) ═══════════════════ -->
 
 <div align="center">
 
@@ -129,191 +230,83 @@ class NijjilNarula:
 
 **🤖 AI · LLMs · Agentic Frameworks**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/🕸️_LangGraph-7C3AED?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge&logoColor=black)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![vLLM](https://img.shields.io/badge/⚡_vLLM-6366F1?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&logo=python&logoColor=090D16&labelColor=090D16)
+![PyTorch](https://img.shields.io/badge/PyTorch-FF2A85?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=090D16)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-8B5CF6?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=090D16)
+![LangChain](https://img.shields.io/badge/LangChain-00F5D4?style=for-the-badge&logo=langchain&logoColor=090D16&labelColor=090D16)
+![LangGraph](https://img.shields.io/badge/LangGraph-8B5CF6?style=for-the-badge&logo=chainlink&logoColor=white&labelColor=090D16)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=090D16&labelColor=090D16)
+![vLLM](https://img.shields.io/badge/vLLM-FF2A85?style=for-the-badge&logoColor=white&labelColor=090D16)
+![Groq](https://img.shields.io/badge/Groq-00F5D4?style=for-the-badge&logoColor=090D16&labelColor=090D16)
 
-**🗄️ Vector DBs · Knowledge Graphs · Search**
+**🗄️ Vector DBs · Knowledge Graphs · Data**
 
-![Pinecone](https://img.shields.io/badge/🌲_Pinecone-00B786?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-00F5D4?style=for-the-badge&logoColor=090D16&labelColor=090D16)
+![FAISS](https://img.shields.io/badge/FAISS-38BDF8?style=for-the-badge&logoColor=090D16&labelColor=090D16)
+![Neo4j](https://img.shields.io/badge/Neo4j-8B5CF6?style=for-the-badge&logo=neo4j&logoColor=white&labelColor=090D16)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-38BDF8?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=090D16)
+![Redis](https://img.shields.io/badge/Redis-FF2A85?style=for-the-badge&logo=redis&logoColor=white&labelColor=090D16)
+![SQLite](https://img.shields.io/badge/SQLite-8B5CF6?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=090D16)
 
-**🚀 APIs · Backends · Frontend**
+**🚀 APIs · Serving · Cloud & LLMOps**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**☁️ MLOps · Cloud · DevOps**
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00F5D4?style=for-the-badge&logo=fastapi&logoColor=090D16&labelColor=090D16)
+![Flask](https://img.shields.io/badge/Flask-E2E8F0?style=for-the-badge&logo=flask&logoColor=090D16&labelColor=090D16)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF2A85?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=090D16)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-38BDF8?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=090D16)
+![Docker](https://img.shields.io/badge/Docker-00F5D4?style=for-the-badge&logo=docker&logoColor=090D16&labelColor=090D16)
+![Helm](https://img.shields.io/badge/Helm-8B5CF6?style=for-the-badge&logo=helm&logoColor=white&labelColor=090D16)
+![AWS](https://img.shields.io/badge/AWS-F59E0B?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=090D16)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-8B5CF6?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=090D16)
+![Prometheus](https://img.shields.io/badge/Prometheus-FF2A85?style=for-the-badge&logo=prometheus&logoColor=white&labelColor=090D16)
+![Grafana](https://img.shields.io/badge/Grafana-F59E0B?style=for-the-badge&logo=grafana&logoColor=white&labelColor=090D16)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
 
-## 🌟 Featured Projects
+<!-- ═══════════════════ EDUCATION & CERTIFICATIONS ═══════════════════ -->
 
 <div align="center">
 
-| 🏥 [**Healix-AI**](https://github.com/Nijjil-Narula/Healix-AI) | 🚨 [**Incident Copilot**](https://github.com/Nijjil-Narula/incident-copilot) |
-|:---:|:---:|
-| Privacy-preserving clinical diagnostic assistant | Production DevOps incident response copilot |
-| `Groq LLaMA 3.3` · `Pinecone` · `LangChain` · `Flask` · `AWS EC2` | `Gemini 3.5` · `FAISS` · `FastAPI` · `Redis` · `LangSmith` |
-| [![Healix](https://img.shields.io/badge/🔗_View_Repo-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/Healix-AI) | [![Copilot](https://img.shields.io/badge/🔗_View_Repo-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/incident-copilot) |
+### 🎓 Education & Certifications
 
-| 🛡️ [**KAVACH-RAG**](https://github.com/Nijjil-Narula/KAVACH-RAG) | 🔍 [**Semantic Search Engine**](https://github.com/Nijjil-Narula/Domain-Specific-Semantic-Search---Document-Ranking-Engine) |
-|:---:|:---:|
-| Production-grade cybersecurity RAG pipeline | Domain-specific semantic search & document ranking |
-| `Python` · `RAG` · `Cybersecurity` · `LLM` | `Bi-Encoders` · `Cross-Encoder` · `FAISS` · `0.91 NDCG@10` |
-| [![KAVACH](https://img.shields.io/badge/🔗_View_Repo-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/KAVACH-RAG) | [![Search](https://img.shields.io/badge/🔗_View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/Domain-Specific-Semantic-Search---Document-Ranking-Engine) |
+| 🎓 Credential | 🏛️ Institution / Issuer | 📅 Details |
+|:---|:---|:---|
+| **BCA — Computer Applications** | Vivekananda Institute of Professional Studies (VIPS), Delhi | `2023 – 2026` · **7.4 / 10 GPA** |
+| 🟠 **OCI 2025 Certified Generative AI Professional** | Oracle | Credential ID: `OC7582375` |
+| 🟣 **Ultimate RAG Bootcamp (Traditional → Agentic)** | Krish Naik | Cloud Deployment & Agentic RAG |
+| 🔵 **100 Days of Code: Python Pro Bootcamp** | Angela Yu · Udemy | Full-Stack & Automation |
 
 </div>
 
-<br/>
+<img width="100%" src="./assets/divider-pulse.svg" alt="Animated Divider"/>
 
-## ⚙️ Engineering Highlights
-
-<details>
-<summary>🚀 &nbsp;<strong>High-Concurrency LLM Infrastructure</strong> &nbsp;—&nbsp; 12+ zero-downtime Helm releases / week</summary>
-<br/>
-
-Architected Kubernetes-deployed AI gateways serving local open-source LLMs via **vLLM (PagedAttention)** with SLA-aware load balancing, **Redis semantic caching**, local PyTorch prompt-injection classifiers, PII masking, and **Prometheus/Grafana** observability telemetry — shipping **12+ zero-downtime Helm releases/week** via GitHub Actions CI/CD.
-
-</details>
-
-<details>
-<summary>🕸️ &nbsp;<strong>Multi-Hop GraphRAG Orchestration</strong> &nbsp;—&nbsp; 35% precision gain · 8,500+ triples · 1,200+ PDF pages</summary>
-<br/>
-
-Engineered hybrid knowledge systems combining **Neo4j Knowledge Graphs** and **Pinecone vector stores** orchestrated via **LangGraph**, extracting **8,500+ entity-relation triples** from **1,200+ PDF pages** — boosting multi-step reasoning precision by **35%** over standard RAG baselines.
-
-</details>
-
-<details>
-<summary>⚡ &nbsp;<strong>Sub-200ms Semantic Retrieval</strong> &nbsp;—&nbsp; 0.91 NDCG@10 · 42% latency reduction · 500K+ docs</summary>
-<br/>
-
-Fine-tuned transformer **Bi-Encoders** (Multiple Negatives Ranking Loss) achieving **0.91 NDCG@10**, paired with memory-mapped **FAISS indexes** and **Cross-Encoder rerankers** — cutting lookup latency by **42%** to **sub-200ms p95** across a **500K+ document** corpus.
-
-</details>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🎓 Education & Certifications
+<!-- ═══════════════════ CONNECT & QUOTE ═══════════════════ -->
 
 <div align="center">
 
-| 🎓 Degree | 🏫 Institution | 📅 Period | ⭐ GPA |
-|:---:|:---:|:---:|:---:|
-| **BCA — Computer Applications** | Vivekananda Institute of Professional Studies (VIPS), Delhi | 2023 – 2026 | **7.4 / 10** |
-
-</div>
-
-<br/>
-
-**📜 Certifications**
-
-<div align="center">
-
-| Badge | Certification | Issuer |
-|:---:|:---|:---|
-| 🟠 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | Oracle — `OC7582375` |
-| 🟣 | **Ultimate RAG Bootcamp: Traditional → Agentic Systems + Cloud Deployment** | Krish Naik |
-| 🔵 | **100 Days of Code: The Complete Python Pro Bootcamp** | Angela Yu · Udemy |
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🔭 Currently Focusing On
-
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║  🧠  Agentic AI & Multi-Agent Systems                               ║
-║      Deterministic LangGraph state graphs, autonomous tool-calling  ║
-║      orchestration, memory-backed agent coordination                ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  🕸️  Production GraphRAG & Document Intelligence                    ║
-║      Scaling hybrid Neo4j + Pinecone pipelines for multi-hop        ║
-║      reasoning with Cross-Encoder reranking                         ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  ⚡  LLMOps & High-Throughput Serving                               ║
-║      Hardening vLLM on Kubernetes with semantic caching,            ║
-║      prompt-injection guardrails, zero-downtime Helm pipelines      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-<br/>
-
-## 🤝 What I'm Looking For
-
-<div align="center">
-
-| Role | Focus |
-|:---:|:---|
-| 🧠 **Agentic AI Engineer** | LangGraph orchestration, autonomous tool-calling, stateful multi-agent coordination |
-| 🔍 **RAG Systems Engineer** | Hybrid FAISS/Pinecone + Neo4j GraphRAG, fine-tuned Bi-Encoders, Cross-Encoder reranking |
-| ☁️ **LLMOps Engineer** | vLLM serving, Kubernetes/Docker deployments, Prometheus/Grafana observability |
-| 🏢 **GenAI Platform Engineer** | FastAPI microservices, semantic caching, prompt-injection classifiers, PII guardrails |
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-### 📫 Let's Connect & Build Something Awesome
+### 🌐 Let's Build Something Extraordinary
 
 <a href="https://linkedin.com/in/nijjil-narula">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect!-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-00F5D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090D16" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="mailto:nijjilnarulas@outlook.com">
-  <img src="https://img.shields.io/badge/Email-Drop%20a%20Message-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Drop_a_Message-8B5CF6?style=for-the-badge&logo=microsoft-outlook&logoColor=white&labelColor=090D16" alt="Email"/>
 </a>
 &nbsp;
 <a href="https://github.com/Nijjil-Narula">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-FF2A85?style=for-the-badge&logo=github&logoColor=white&labelColor=090D16" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" width="80%"/>
-
-<br/><br/>
-
----
-
-<sub>⭐ <em>"Turning unstructured enterprise data into autonomous, production-grade intelligence."</em> ⭐</sub>
-
-<br/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" width="80%"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+<br/>
+
+<!-- ═══════════════════ ANIMATED CYBER WAVE FOOTER ═══════════════════ -->
+<img width="100%" src="./assets/footer-wave.svg" alt="Animated Cyber Wave Footer"/>

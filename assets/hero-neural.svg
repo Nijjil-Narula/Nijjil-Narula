@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Deep Space Canvas -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+
+    <!-- Moving Aurora Gradients -->
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#00F5D4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.40"/>
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbMagenta" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#EC4899" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shimmering Name Gradient -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="25%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="75%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <!-- Cyber Grid Pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Scanline Beam -->
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Clip inside rounded frame -->
+    <clipPath id="frameClip">
+      <rect x="2" y="2" width="1196" height="316" rx="18"/>
+    </clipPath>
+
+    <!-- Neural Packet Paths (Left & Right) -->
+    <path id="lp1" d="M 70 80 L 185 135 L 120 230"/>
+    <path id="lp2" d="M 185 135 L 285 95 L 330 205 L 120 230"/>
+    <path id="rp1" d="M 1130 90 L 1015 145 L 1085 240"/>
+    <path id="rp2" d="M 1015 145 L 910 95 L 870 210 L 1085 240"/>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Base Canvas -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Drifting Aurora Orbs (Moving Background) -->
+    <ellipse cx="260" cy="140" rx="340" ry="220" fill="url(#orbCyan)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 180,45; -40,25; 0,0" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="620" cy="170" rx="380" ry="230" fill="url(#orbViolet)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -140,-40; 110,30; 0,0" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="960" cy="160" rx="330" ry="210" fill="url(#orbMagenta)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -160,35; 50,-35; 0,0" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Cyber Grid Overlay -->
+    <rect width="1200" height="320" fill="url(#cyberGrid)"/>
+
+    <!-- Moving Scanline Beam -->
+    <rect x="0" y="-60" width="1200" height="60" fill="url(#scanGrad)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,420" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left Neural Network / Knowledge Graph -->
+    <g stroke-linecap="round">
+      <line x1="70" y1="80" x2="185" y2="135" stroke="#00F5D4" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="185" y1="135" x2="120" y2="230" stroke="#00F5D4" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="185" y1="135" x2="285" y2="95" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.4"/>
+      <line x1="285" y1="95" x2="330" y2="205" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="120" y1="230" x2="330" y2="205" stroke="#FF2A85" stroke-width="1.1" stroke-opacity="0.3"/>
+      <line x1="185" y1="135" x2="330" y2="205" stroke="#00F5D4" stroke-width="0.9" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Right Neural Network / Knowledge Graph -->
+    <g stroke-linecap="round">
+      <line x1="1130" y1="90" x2="1015" y2="145" stroke="#FF2A85" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="1015" y1="145" x2="1085" y2="240" stroke="#FF2A85" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="1015" y1="145" x2="910" y2="95" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.4"/>
+      <line x1="910" y1="95" x2="870" y2="210" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.35"/>
+      <line x1="1085" y1="240" x2="870" y2="210" stroke="#00F5D4" stroke-width="1.1" stroke-opacity="0.3"/>
+      <line x1="1015" y1="145" x2="870" y2="210" stroke="#FF2A85" stroke-width="0.9" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Animated Data Packets Traveling Along Graph Edges -->
+    <circle r="3.2" fill="#00F5D4">
+      <animateMotion dur="3.6s" repeatCount="indefinite">
+        <mpath href="#lp1"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#FF2A85">
+      <animateMotion dur="4.8s" repeatCount="indefinite">
+        <mpath href="#lp2"/>
+      </animateMotion>
+    </circle>
+    <circle r="3.2" fill="#FF2A85">
+      <animateMotion dur="3.8s" repeatCount="indefinite">
+        <mpath href="#rp1"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#00F5D4">
+      <animateMotion dur="5s" repeatCount="indefinite">
+        <mpath href="#rp2"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Pulsing Graph Nodes -->
+    <g>
+      <circle cx="70" cy="80" r="4.5" fill="#00F5D4">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="185" cy="135" r="6" fill="#00F5D4" fill-opacity="0.25" stroke="#00F5D4" stroke-width="1.5">
+        <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="120" cy="230" r="4.5" fill="#FF2A85">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="285" cy="95" r="4.5" fill="#A855F7">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="330" cy="205" r="4" fill="#00F5D4" fill-opacity="0.8"/>
+
+      <circle cx="1130" cy="90" r="4.5" fill="#FF2A85">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1015" cy="145" r="6" fill="#A855F7" fill-opacity="0.25" stroke="#A855F7" stroke-width="1.5">
+        <animate attributeName="r" values="5;8;5" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1085" cy="240" r="4.5" fill="#00F5D4">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="910" cy="95" r="4.5" fill="#A855F7">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="3.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="870" cy="210" r="4" fill="#FF2A85" fill-opacity="0.8"/>
+    </g>
+
+    <!-- Floating Ambient Particles -->
+    <circle cx="430" cy="60" r="1.8" fill="#00F5D4" fill-opacity="0.6">
+      <animate attributeName="cy" values="60;42;60" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="770" cy="260" r="2" fill="#FF2A85" fill-opacity="0.6">
+      <animate attributeName="cy" values="260;240;260" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="275" r="1.5" fill="#A855F7" fill-opacity="0.7">
+      <animate attributeName="cy" values="275;255;275" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="52" r="1.6" fill="#00F5D4" fill-opacity="0.5">
+      <animate attributeName="cy" values="52;68;52" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top HUD Telemetry Bar -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">
+      <rect x="440" y="34" width="320" height="24" rx="12" fill="#0F172A" fill-opacity="0.85" stroke="#00F5D4" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="460" cy="46" r="4" fill="#00F5D4">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="608" y="50" text-anchor="middle" fill="#94A3B8">SYS.ONLINE // DELHI, IN // OPEN TO ROLES</text>
+    </g>
+
+    <!-- Main Hero Name -->
+    <text x="600" y="152" text-anchor="middle"
+          font-family="'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+          font-size="64" font-weight="800" letter-spacing="5"
+          fill="url(#nameGrad)">
+      NIJJIL NARULA
+    </text>
+
+    <!-- Role Subtitle Pill -->
+    <rect x="295" y="180" width="610" height="36" rx="18" fill="#0F172A" fill-opacity="0.82" stroke="url(#borderGrad)" stroke-width="1.2"/>
+    <text x="600" y="203" text-anchor="middle"
+          font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14.5" font-weight="600" letter-spacing="1.6" fill="#E2E8F0">
+      AI/ML ENGINEER  •  RAG &amp; GRAPHRAG ARCHITECT  •  LLMOPS
+    </text>
+
+    <!-- Bottom Micro-Tagline -->
+    <text x="600" y="256" text-anchor="middle"
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif"
+          font-size="14" fill="#94A3B8" letter-spacing="0.8">
+      Turning unstructured enterprise chaos into grounded, autonomous intelligence
+    </text>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 18 40 L 18 18 L 40 18" stroke="#00F5D4" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 1160 18 L 1182 18 L 1182 40" stroke="#FF2A85" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 18 280 L 18 302 L 40 302" stroke="#8B5CF6" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M 1160 302 L 1182 302 L 1182 280" stroke="#00F5D4" stroke-width="2" stroke-opacity="0.75"/>
+  </g>
+
+  <!-- Outer Glowing Frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
