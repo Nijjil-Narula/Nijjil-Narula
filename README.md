@@ -1,1 +1,319 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEFOSU1BVEVEIFdBVkUgSEVBREVSIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KPGltZyB3aWR0aD0iMTAwJSIgc3JjPSJodHRwczovL2NhcHN1bGUtcmVuZGVyLnZlcmNlbC5hcHAvYXBpP3R5cGU9d2F2aW5nJmNvbG9yPWdyYWRpZW50JmN1c3RvbUNvbG9yTGlzdD02LDExLDIwJmhlaWdodD0xODAmc2VjdGlvbj1oZWFkZXImdGV4dD1OaWpqaWwlMjBOYXJ1bGEmZm9udFNpemU9NDImZm9udENvbG9yPWZmZiZhbmltYXRpb249dHdpbmtsaW5nJmZvbnRBbGlnblk9MzImZGVzYz1BSSUyRk1MJTIwRW5naW5lZXIlMjAlRTIlODAlQTIlMjBSQUclMjBBcmNoaXRlY3QlMjAlRTIlODAlQTIlMjBMTE1PcHMmZGVzY0FsaWduWT01NCZkZXNjU2l6ZT0xOCIvPgoKPCEtLSDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgVFlQSU5HIEFOSU1BVElPTiDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgLS0+CjxhIGhyZWY9Imh0dHBzOi8vZ2l0LmlvL3R5cGluZy1zdmciPgogIDxpbWcgc3JjPSJodHRwczovL3JlYWRtZS10eXBpbmctc3ZnLmRlbW9sYWIuY29tP2ZvbnQ9SmV0QnJhaW5zK01vbm8md2VpZ2h0PTcwMCZzaXplPTIyJmR1cmF0aW9uPTMwMDAmcGF1c2U9ODAwJmNvbG9yPUE4NTVGNyZjZW50ZXI9dHJ1ZSZ2Q2VudGVyPXRydWUmbXVsdGlsaW5lPWZhbHNlJnJlcGVhdD10cnVlJndpZHRoPTcwMCZsaW5lcz3wn6SWK0J1aWxkaW5nK1Byb2R1Y3Rpb24rUkFHKyUyNitHcmFwaFJBRytTeXN0ZW1zO/Cfp6ArTGFuZ0dyYXBoK0FnZW50aWMrQUkrQXJjaGl0ZWN0O+KaoSt2TExNKyUyQitLdWJlcm5ldGVzKyUyQitMTE1PcHMrRW5naW5lZXI78J+UpStUdXJuaW5nK0RhdGEraW50bytBdXRvbm9tb3VzK0ludGVsbGlnZW5jZTvwn5qAK0dyb3ErJTdDK0dlbWluaSslN0MrT3BlbkFJKyU3QytQaW5lY29uZSslN0MrTmVvNGoiIGFsdD0iVHlwaW5nIFNWRyIgLz4KPC9hPgoKPGJyLz4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEJBREdFUyBST1cg4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIC0tPgo8cD4KICA8YSBocmVmPSJodHRwczovL2xpbmtlZGluLmNvbS9pbi9uaWpqaWwtbmFydWxhIj4KICAgIDxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpbmtlZEluLTBBNjZDMj9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289bGlua2VkaW4mbG9nb0NvbG9yPXdoaXRlIi8+CiAgPC9hPgogIDxhIGhyZWY9Im1haWx0bzpuaWpqaWxuYXJ1bGFzQG91dGxvb2suY29tIj4KICAgIDxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL091dGxvb2stMDA3OEQ0P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1taWNyb3NvZnQtb3V0bG9vayZsb2dvQ29sb3I9d2hpdGUiLz4KICA8L2E+CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL05pamppbC1OYXJ1bGEiPgogICAgPGltZyBzcmM9Imh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViLTE4MTcxNz9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViJmxvZ29Db2xvcj13aGl0ZSIvPgogIDwvYT4KICA8aW1nIHNyYz0iaHR0cHM6Ly9rb21hcmV2LmNvbS9naHB2Yy8/dXNlcm5hbWU9TmlqamlsLU5hcnVsYSZzdHlsZT1mb3ItdGhlLWJhZGdlJmNvbG9yPWJsdWV2aW9sZXQmbGFiZWw9UHJvZmlsZStWaWV3cyIvPgogIDxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi9mb2xsb3dlcnMvTmlqamlsLU5hcnVsYT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViJmxvZ29Db2xvcj13aGl0ZSZjb2xvcj1mZjY5YjQmbGFiZWw9Rm9sbG93ZXJzIi8+CjwvcD4KCjwvZGl2PgoKPGJyLz4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEFCT1VUIE1FIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KCjxpbWcgc3JjPSJodHRwczovL3VzZXItaW1hZ2VzLmdpdGh1YnVzZXJjb250ZW50LmNvbS83MzA5NzU2MC8xMTU4MzQ0NzctZGJhYjQ1MDAtYTQ0Ny0xMWViLTkwOGEtMTM5YTZlZGFlYzVjLmdpZiIgd2lkdGg9IjEwMCUiPgoKPHRhYmxlIGFsaWduPSJjZW50ZXIiIGJvcmRlcj0iMCI+Cjx0cj4KPHRkIHdpZHRoPSI1NSUiIHZhbGlnbj0idG9wIj4KCiMjIyDwn5G+IEFib3V0IE1lCgpgYGBweXRob24KY2xhc3MgTmlqamlsTmFydWxhOgogICAgbmFtZSAgICAgPSAiTmlqamlsIE5hcnVsYSIKICAgIHJvbGUgICAgID0gIkFJL01MIEVuZ2luZWVyIgogICAgbG9jYXRpb24gPSAiRGVsaGksIEluZGlhIPCfh67wn4ezIgogICAgb3Blbl90byAgPSAiRnVsbC10aW1lIFJvbGVzIMK3IFJlbW90ZSBPSyIKCiAgICBzdGFjayA9IHsKICAgICAgICAiYWdlbnRpY19haSIgIDogWyJMYW5nR3JhcGgiLCAiTGFuZ0NoYWluIiwgInZMTE0iXSwKICAgICAgICAicmFnX3N5c3RlbXMiIDogWyJQaW5lY29uZSIsICJGQUlTUyIsICJOZW80aiJdLAogICAgICAgICJsbG1zIiAgICAgICAgOiBbIkdyb3EgTExhTUEiLCAiR2VtaW5pIiwgIkdQVCJdLAogICAgICAgICJtbG9wcyIgICAgICAgOiBbIkt1YmVybmV0ZXMiLCAiRG9ja2VyIiwgIkhlbG0iXSwKICAgICAgICAib2JzZXJ2YWJpbGl0eSI6IFsiUHJvbWV0aGV1cyIsICJHcmFmYW5hIiwgIkxhbmdTbWl0aCJdLAogICAgfQoKICAgIGZ1bl9mYWN0ID0gIkkgdHVybiB1bnN0cnVjdHVyZWQgY2hhb3Mg4oaSIGtub3dsZWRnZSBncmFwaHMg8J+VuO+4jyIKYGBgCgo8L3RkPgo8dGQgd2lkdGg9IjQ1JSIgdmFsaWduPSJ0b3AiIGFsaWduPSJjZW50ZXIiPgoKPGltZyBzcmM9Imh0dHBzOi8vbWVkaWEuZ2lwaHkuY29tL21lZGlhL3FnUVVnZ0FDM1BmdjY4N3FQQy9naXBoeS5naWYiIHdpZHRoPSIyODAiIGFsdD0iY29kaW5nIGdpZiIvPgoKPiDwn46vICoqT3BlbiB0byBPcHBvcnR1bml0aWVzKioKPiBBSS9NTCDCtyBHZW5BSSDCtyBMTE1PcHMgcm9sZXMKPiBEZWxoaSwgSW5kaWEgwrcgUmVtb3RlIFdlbGNvbWUKCjwvdGQ+CjwvdHI+CjwvdGFibGU+Cgo8aW1nIHNyYz0iaHR0cHM6Ly91c2VyLWltYWdlcy5naXRodWJ1c2VyY29udGVudC5jb20vNzMwOTc1NjAvMTE1ODM0NDc3LWRiYWI0NTAwLWE0NDctMTFlYi05MDhhLTEzOWE2ZWRhZWM1Yy5naWYiIHdpZHRoPSIxMDAlIj4KCjxici8+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBHSVRIVUIgVFJPUEhJRVMg4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIC0tPgoKPGRpdiBhbGlnbj0iY2VudGVyIj4KCiMjIyDwn4+GIEdpdEh1YiBUcm9waGllcwoKPGltZyBzcmM9Imh0dHBzOi8vZ2l0aHViLXByb2ZpbGUtdHJvcGh5LnZlcmNlbC5hcHAvP3VzZXJuYW1lPU5pamppbC1OYXJ1bGEmdGhlbWU9cmFkaWNhbCZuby1mcmFtZT10cnVlJm5vLWJnPXRydWUmbWFyZ2luLXc9NiZjb2x1bW49NyIgYWx0PSJHaXRIdWIgVHJvcGhpZXMiLz4KCjwvZGl2PgoKPGJyLz4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIFNUQVRTIENBUkRTIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KCjxkaXYgYWxpZ249ImNlbnRlciI+CgojIyMg8J+TiiBHaXRIdWIgU3RhdHMKCjxpbWcgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGk/dXNlcm5hbWU9TmlqamlsLU5hcnVsYSZzaG93X2ljb25zPXRydWUmdGhlbWU9cmFkaWNhbCZoaWRlX2JvcmRlcj10cnVlJmJnX2NvbG9yPTBEMTExNyZ0aXRsZV9jb2xvcj1BODU1RjcmaWNvbl9jb2xvcj1GOTczMTYmdGV4dF9jb2xvcj1FMkU4RjAmcmFua19pY29uPXBlcmNlbnRpbGUmaW5jbHVkZV9hbGxfY29tbWl0cz10cnVlJmNvdW50X3ByaXZhdGU9dHJ1ZSIgd2lkdGg9IjQ5JSIgYWx0PSJHaXRIdWIgU3RhdHMiLz4KPGltZyBzcmM9Imh0dHBzOi8vZ2l0aHViLXJlYWRtZS1zdGF0cy52ZXJjZWwuYXBwL2FwaS90b3AtbGFuZ3MvP3VzZXJuYW1lPU5pamppbC1OYXJ1bGEmbGF5b3V0PWNvbXBhY3QmdGhlbWU9cmFkaWNhbCZoaWRlX2JvcmRlcj10cnVlJmJnX2NvbG9yPTBEMTExNyZ0aXRsZV9jb2xvcj1BODU1RjcmdGV4dF9jb2xvcj1FMkU4RjAmbGFuZ3NfY291bnQ9OCIgd2lkdGg9IjQ5JSIgYWx0PSJUb3AgTGFuZ3VhZ2VzIi8+Cgo8YnIvPjxici8+Cgo8aW1nIHNyYz0iaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0cmVhay1zdGF0cy5oZXJva3VhcHAuY29tLz91c2VyPU5pamppbC1OYXJ1bGEmdGhlbWU9cmFkaWNhbCZoaWRlX2JvcmRlcj10cnVlJmJhY2tncm91bmQ9MEQxMTE3JnJpbmc9QTg1NUY3JmZpcmU9Rjk3MzE2JmN1cnJTdHJlYWtMYWJlbD1BODU1Rjcmc2lkZUxhYmVscz1FMkU4RjAmZGF0ZXM9NkI3MjgwIiB3aWR0aD0iNzAlIiBhbHQ9IkdpdEh1YiBTdHJlYWsiLz4KCjwvZGl2PgoKPGJyLz4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEFDVElWSVRZIEdSQVBIIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KCjxkaXYgYWxpZ249ImNlbnRlciI+CgojIyMg8J+TiCBDb250cmlidXRpb24gR3JhcGgKCjxpbWcgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtYWN0aXZpdHktZ3JhcGgudmVyY2VsLmFwcC9ncmFwaD91c2VybmFtZT1OaWpqaWwtTmFydWxhJmJnX2NvbG9yPTBEMTExNyZjb2xvcj1BODU1RjcmbGluZT1GOTczMTYmcG9pbnQ9RUM0ODk5JmFyZWE9dHJ1ZSZhcmVhX2NvbG9yPUE4NTVGNyZoaWRlX2JvcmRlcj10cnVlJmN1c3RvbV90aXRsZT1OaWpqaWwncyUyMENvbnRyaWJ1dGlvbiUyMFRpbWVsaW5lIiB3aWR0aD0iOTglIiBhbHQ9IkFjdGl2aXR5IEdyYXBoIi8+Cgo8L2Rpdj4KCjxici8+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBTTkFLRSDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgLS0+Cgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKIyMjIPCfkI0gQ29udHJpYnV0aW9ucyBTbmFrZQoKPHBpY3R1cmU+CiAgPHNvdXJjZSBtZWRpYT0iKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSIgc3Jjc2V0PSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vTmlqamlsLU5hcnVsYS9OaWpqaWwtTmFydWxhL291dHB1dC9naXRodWItY29udHJpYnV0aW9uLWdyaWQtc25ha2UtZGFyay5zdmciPgogIDxzb3VyY2UgbWVkaWE9IihwcmVmZXJzLWNvbG9yLXNjaGVtZTogbGlnaHQpIiBzcmNzZXQ9Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9OaWpqaWwtTmFydWxhL05pamppbC1OYXJ1bGEvb3V0cHV0L2dpdGh1Yi1jb250cmlidXRpb24tZ3JpZC1zbmFrZS5zdmciPgogIDxpbWcgYWx0PSJzbmFrZSBlYXRpbmcgY29udHJpYnV0aW9ucyIgc3JjPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vTmlqamlsLU5hcnVsYS9OaWpqaWwtTmFydWxhL291dHB1dC9naXRodWItY29udHJpYnV0aW9uLWdyaWQtc25ha2UtZGFyay5zdmciLz4KPC9waWN0dXJlPgoKPC9kaXY+Cgo8YnIvPgoKPGltZyBzcmM9Imh0dHBzOi8vdXNlci1pbWFnZXMuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzczMDk3NTYwLzExNTgzNDQ3Ny1kYmFiNDUwMC1hNDQ3LTExZWItOTA4YS0xMzlhNmVkYWVjNWMuZ2lmIiB3aWR0aD0iMTAwJSI+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBURUNIIFNUQUNLIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KCjxkaXYgYWxpZ249ImNlbnRlciI+CgojIyMg8J+boO+4jyBUZWNoIEFyc2VuYWwKCioq8J+kliBBSSDCtyBMTE1zIMK3IEFnZW50aWMgRnJhbWV3b3JrcyoqCgohW1B5dGhvbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9QeXRob24tMzc3NkFCP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1weXRob24mbG9nb0NvbG9yPXdoaXRlKQohW1B5VG9yY2hdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUHlUb3JjaC1FRTRDMkM/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXB5dG9yY2gmbG9nb0NvbG9yPXdoaXRlKQohW1RlbnNvckZsb3ddKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvVGVuc29yRmxvdy1GRjZGMDA/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXRlbnNvcmZsb3cmbG9nb0NvbG9yPXdoaXRlKQohW0xhbmdDaGFpbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS/wn6acX0xhbmdDaGFpbi0xQzNDM0M/c3R5bGU9Zm9yLXRoZS1iYWRnZSkKIVtMYW5nR3JhcGhdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2Uv8J+VuO+4j19MYW5nR3JhcGgtN0MzQUVEP3N0eWxlPWZvci10aGUtYmFkZ2UpCiFbSHVnZ2luZ0ZhY2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2Uv8J+kl19IdWdnaW5nRmFjZS1GRkQyMUU/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvQ29sb3I9YmxhY2spCiFbR3JvcV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9Hcm9xLUY1NTAzNj9zdHlsZT1mb3ItdGhlLWJhZGdlKQohW3ZMTE1dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2Uv4pqhX3ZMTE0tNjM2NkYxP3N0eWxlPWZvci10aGUtYmFkZ2UpCgoqKvCfl4TvuI8gVmVjdG9yIERCcyDCtyBLbm93bGVkZ2UgR3JhcGhzIMK3IFNlYXJjaCoqCgohW1BpbmVjb25lXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL/CfjLJfUGluZWNvbmUtMDBCNzg2P3N0eWxlPWZvci10aGUtYmFkZ2UpCiFbRkFJU1NdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRkFJU1MtMDQ2N0RGP3N0eWxlPWZvci10aGUtYmFkZ2UpCiFbTmVvNGpdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTmVvNGotMDA4Q0MxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1uZW80aiZsb2dvQ29sb3I9d2hpdGUpCiFbUG9zdGdyZVNRTF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9Qb3N0Z3JlU1FMLTQxNjlFMT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cG9zdGdyZXNxbCZsb2dvQ29sb3I9d2hpdGUpCiFbUmVkaXNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUmVkaXMtREMzODJEP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1yZWRpcyZsb2dvQ29sb3I9d2hpdGUpCiFbU1FMaXRlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1NRTGl0ZS0wMDNCNTc/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXNxbGl0ZSZsb2dvQ29sb3I9d2hpdGUpCgoqKvCfmoAgQVBJcyDCtyBCYWNrZW5kcyDCtyBGcm9udGVuZCoqCgohW0Zhc3RBUEldKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRmFzdEFQSS0wMDk2ODg/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWZhc3RhcGkmbG9nb0NvbG9yPXdoaXRlKQohW0ZsYXNrXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0ZsYXNrLTAwMDAwMD9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Zmxhc2smbG9nb0NvbG9yPXdoaXRlKQohW1N0cmVhbWxpdF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9TdHJlYW1saXQtRkY0QjRCP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1zdHJlYW1saXQmbG9nb0NvbG9yPXdoaXRlKQohW1BhbmRhc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9QYW5kYXMtMTUwNDU4P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1wYW5kYXMmbG9nb0NvbG9yPXdoaXRlKQohW051bVB5XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL051bVB5LTAxMzI0Mz9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289bnVtcHkmbG9nb0NvbG9yPXdoaXRlKQohW1Bvc3RtYW5dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUG9zdG1hbi1GRjZDMzc/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXBvc3RtYW4mbG9nb0NvbG9yPXdoaXRlKQoKKirimIHvuI8gTUxPcHMgwrcgQ2xvdWQgwrcgRGV2T3BzKioKCiFbS3ViZXJuZXRlc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9LdWJlcm5ldGVzLTMyNkNFNT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289a3ViZXJuZXRlcyZsb2dvQ29sb3I9d2hpdGUpCiFbRG9ja2VyXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0RvY2tlci0yNDk2RUQ/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWRvY2tlciZsb2dvQ29sb3I9d2hpdGUpCiFbQVdTXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0FXUy1GRjk5MDA/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWFtYXpvbmF3cyZsb2dvQ29sb3I9d2hpdGUpCiFbR2l0SHViIEFjdGlvbnNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViX0FjdGlvbnMtMjA4OEZGP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1naXRodWJhY3Rpb25zJmxvZ29Db2xvcj13aGl0ZSkKIVtQcm9tZXRoZXVzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1Byb21ldGhldXMtRTY1MjJDP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1wcm9tZXRoZXVzJmxvZ29Db2xvcj13aGl0ZSkKIVtHcmFmYW5hXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0dyYWZhbmEtRjQ2ODAwP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1ncmFmYW5hJmxvZ29Db2xvcj13aGl0ZSkKIVtMaW51eF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9MaW51eC1GQ0M2MjQ/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWxpbnV4JmxvZ29Db2xvcj1ibGFjaykKIVtIZWxtXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0hlbG0tMEYxNjg5P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1oZWxtJmxvZ29Db2xvcj13aGl0ZSkKCjwvZGl2PgoKPGltZyBzcmM9Imh0dHBzOi8vdXNlci1pbWFnZXMuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzczMDk3NTYwLzExNTgzNDQ3Ny1kYmFiNDUwMC1hNDQ3LTExZWItOTA4YS0xMzlhNmVkYWVjNWMuZ2lmIiB3aWR0aD0iMTAwJSI+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBGRUFUVVJFRCBQUk9KRUNUUyDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgLS0+CgojIyDwn4yfIEZlYXR1cmVkIFByb2plY3RzCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKfCDwn4+lIFsqKkhlYWxpeC1BSSoqXShodHRwczovL2dpdGh1Yi5jb20vTmlqamlsLU5hcnVsYS9IZWFsaXgtQUkpIHwg8J+aqCBbKipJbmNpZGVudCBDb3BpbG90KipdKGh0dHBzOi8vZ2l0aHViLmNvbS9OaWpqaWwtTmFydWxhL2luY2lkZW50LWNvcGlsb3QpIHwKfDotLS06fDotLS06fAp8IFByaXZhY3ktcHJlc2VydmluZyBjbGluaWNhbCBkaWFnbm9zdGljIGFzc2lzdGFudCB8IFByb2R1Y3Rpb24gRGV2T3BzIGluY2lkZW50IHJlc3BvbnNlIGNvcGlsb3QgfAp8IGBHcm9xIExMYU1BIDMuM2AgwrcgYFBpbmVjb25lYCDCtyBgTGFuZ0NoYWluYCDCtyBgRmxhc2tgIMK3IGBBV1MgRUMyYCB8IGBHZW1pbmkgMy41YCDCtyBgRkFJU1NgIMK3IGBGYXN0QVBJYCDCtyBgUmVkaXNgIMK3IGBMYW5nU21pdGhgIHwKfCBbIVtIZWFsaXhdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2Uv8J+Ul19WaWV3X1JlcG8tRkY2QjZCP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1naXRodWImbG9nb0NvbG9yPXdoaXRlKV0oaHR0cHM6Ly9naXRodWIuY29tL05pamppbC1OYXJ1bGEvSGVhbGl4LUFJKSB8IFshW0NvcGlsb3RdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2Uv8J+Ul19WaWV3X1JlcG8tNEVDREM0P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1naXRodWImbG9nb0NvbG9yPXdoaXRlKV0oaHR0cHM6Ly9naXRodWIuY29tL05pamppbC1OYXJ1bGEvaW5jaWRlbnQtY29waWxvdCkgfAoKfCDwn5uh77iPIFsqKktBVkFDSC1SQUcqKl0oaHR0cHM6Ly9naXRodWIuY29tL05pamppbC1OYXJ1bGEvS0FWQUNILVJBRykgfCDwn5SNIFsqKlNlbWFudGljIFNlYXJjaCBFbmdpbmUqKl0oaHR0cHM6Ly9naXRodWIuY29tL05pamppbC1OYXJ1bGEvRG9tYWluLVNwZWNpZmljLVNlbWFudGljLVNlYXJjaC0tLURvY3VtZW50LVJhbmtpbmctRW5naW5lKSB8Cnw6LS0tOnw6LS0tOnwKfCBQcm9kdWN0aW9uLWdyYWRlIGN5YmVyc2VjdXJpdHkgUkFHIHBpcGVsaW5lIHwgRG9tYWluLXNwZWNpZmljIHNlbWFudGljIHNlYXJjaCAmIGRvY3VtZW50IHJhbmtpbmcgfAp8IGBQeXRob25gIMK3IGBSQUdgIMK3IGBDeWJlcnNlY3VyaXR5YCDCtyBgTExNYCB8IGBCaS1FbmNvZGVyc2AgwrcgYENyb3NzLUVuY29kZXJgIMK3IGBGQUlTU2AgwrcgYDAuOTEgTkRDR0AxMGAgfAp8IFshW0tBVkFDSF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS/wn5SXX1ZpZXdfUmVwby1BODU1Rjc/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWdpdGh1YiZsb2dvQ29sb3I9d2hpdGUpXShodHRwczovL2dpdGh1Yi5jb20vTmlqamlsLU5hcnVsYS9LQVZBQ0gtUkFHKSB8IFshW1NlYXJjaF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS/wn5SXX1ZpZXdfUmVwby1GOTczMTY/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWdpdGh1YiZsb2dvQ29sb3I9d2hpdGUpXShodHRwczovL2dpdGh1Yi5jb20vTmlqamlsLU5hcnVsYS9Eb21haW4tU3BlY2lmaWMtU2VtYW50aWMtU2VhcmNoLS0tRG9jdW1lbnQtUmFua2luZy1FbmdpbmUpIHwKCjwvZGl2PgoKPGJyLz4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEVOR0lORUVSSU5HIEhJR0hMSUdIVFMg4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIC0tPgoKIyMg4pqZ77iPIEVuZ2luZWVyaW5nIEhpZ2hsaWdodHMKCjxkZXRhaWxzPgo8c3VtbWFyeT7wn5qAICZuYnNwOzxzdHJvbmc+SGlnaC1Db25jdXJyZW5jeSBMTE0gSW5mcmFzdHJ1Y3R1cmU8L3N0cm9uZz4gJm5ic3A74oCUJm5ic3A7IDEyKyB6ZXJvLWRvd250aW1lIEhlbG0gcmVsZWFzZXMgLyB3ZWVrPC9zdW1tYXJ5Pgo8YnIvPgoKQXJjaGl0ZWN0ZWQgS3ViZXJuZXRlcy1kZXBsb3llZCBBSSBnYXRld2F5cyBzZXJ2aW5nIGxvY2FsIG9wZW4tc291cmNlIExMTXMgdmlhICoqdkxMTSAoUGFnZWRBdHRlbnRpb24pKiogd2l0aCBTTEEtYXdhcmUgbG9hZCBiYWxhbmNpbmcsICoqUmVkaXMgc2VtYW50aWMgY2FjaGluZyoqLCBsb2NhbCBQeVRvcmNoIHByb21wdC1pbmplY3Rpb24gY2xhc3NpZmllcnMsIFBJSSBtYXNraW5nLCBhbmQgKipQcm9tZXRoZXVzL0dyYWZhbmEqKiBvYnNlcnZhYmlsaXR5IHRlbGVtZXRyeSDigJQgc2hpcHBpbmcgKioxMisgemVyby1kb3dudGltZSBIZWxtIHJlbGVhc2VzL3dlZWsqKiB2aWEgR2l0SHViIEFjdGlvbnMgQ0kvQ0QuCgo8L2RldGFpbHM+Cgo8ZGV0YWlscz4KPHN1bW1hcnk+8J+VuO+4jyAmbmJzcDs8c3Ryb25nPk11bHRpLUhvcCBHcmFwaFJBRyBPcmNoZXN0cmF0aW9uPC9zdHJvbmc+ICZuYnNwO+KAlCZuYnNwOyAzNSUgcHJlY2lzaW9uIGdhaW4gwrcgOCw1MDArIHRyaXBsZXMgwrcgMSwyMDArIFBERiBwYWdlczwvc3VtbWFyeT4KPGJyLz4KCkVuZ2luZWVyZWQgaHlicmlkIGtub3dsZWRnZSBzeXN0ZW1zIGNvbWJpbmluZyAqKk5lbzRqIEtub3dsZWRnZSBHcmFwaHMqKiBhbmQgKipQaW5lY29uZSB2ZWN0b3Igc3RvcmVzKiogb3JjaGVzdHJhdGVkIHZpYSAqKkxhbmdHcmFwaCoqLCBleHRyYWN0aW5nICoqOCw1MDArIGVudGl0eS1yZWxhdGlvbiB0cmlwbGVzKiogZnJvbSAqKjEsMjAwKyBQREYgcGFnZXMqKiDigJQgYm9vc3RpbmcgbXVsdGktc3RlcCByZWFzb25pbmcgcHJlY2lzaW9uIGJ5ICoqMzUlKiogb3ZlciBzdGFuZGFyZCBSQUcgYmFzZWxpbmVzLgoKPC9kZXRhaWxzPgoKPGRldGFpbHM+CjxzdW1tYXJ5PuKaoSAmbmJzcDs8c3Ryb25nPlN1Yi0yMDBtcyBTZW1hbnRpYyBSZXRyaWV2YWw8L3N0cm9uZz4gJm5ic3A74oCUJm5ic3A7IDAuOTEgTkRDR0AxMCDCtyA0MiUgbGF0ZW5jeSByZWR1Y3Rpb24gwrcgNTAwSysgZG9jczwvc3VtbWFyeT4KPGJyLz4KCkZpbmUtdHVuZWQgdHJhbnNmb3JtZXIgKipCaS1FbmNvZGVycyoqIChNdWx0aXBsZSBOZWdhdGl2ZXMgUmFua2luZyBMb3NzKSBhY2hpZXZpbmcgKiowLjkxIE5EQ0dAMTAqKiwgcGFpcmVkIHdpdGggbWVtb3J5LW1hcHBlZCAqKkZBSVNTIGluZGV4ZXMqKiBhbmQgKipDcm9zcy1FbmNvZGVyIHJlcmFua2VycyoqIOKAlCBjdXR0aW5nIGxvb2t1cCBsYXRlbmN5IGJ5ICoqNDIlKiogdG8gKipzdWItMjAwbXMgcDk1KiogYWNyb3NzIGEgKio1MDBLKyBkb2N1bWVudCoqIGNvcnB1cy4KCjwvZGV0YWlscz4KCjxici8+Cgo8aW1nIHNyYz0iaHR0cHM6Ly91c2VyLWltYWdlcy5naXRodWJ1c2VyY29udGVudC5jb20vNzMwOTc1NjAvMTE1ODM0NDc3LWRiYWI0NTAwLWE0NDctMTFlYi05MDhhLTEzOWE2ZWRhZWM1Yy5naWYiIHdpZHRoPSIxMDAlIj4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIEVEVUNBVElPTiDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgLS0+CgojIyDwn46TIEVkdWNhdGlvbiAmIENlcnRpZmljYXRpb25zCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKfCDwn46TIERlZ3JlZSB8IPCfj6sgSW5zdGl0dXRpb24gfCDwn5OFIFBlcmlvZCB8IOKtkCBHUEEgfAp8Oi0tLTp8Oi0tLTp8Oi0tLTp8Oi0tLTp8CnwgKipCQ0Eg4oCUIENvbXB1dGVyIEFwcGxpY2F0aW9ucyoqIHwgVml2ZWthbmFuZGEgSW5zdGl0dXRlIG9mIFByb2Zlc3Npb25hbCBTdHVkaWVzIChWSVBTKSwgRGVsaGkgfCAyMDIzIOKAkyAyMDI2IHwgKio3LjQgLyAxMCoqIHwKCjwvZGl2PgoKPGJyLz4KCioq8J+TnCBDZXJ0aWZpY2F0aW9ucyoqCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKfCBCYWRnZSB8IENlcnRpZmljYXRpb24gfCBJc3N1ZXIgfAp8Oi0tLTp8Oi0tLXw6LS0tfAp8IPCfn6AgfCAqKk9yYWNsZSBDbG91ZCBJbmZyYXN0cnVjdHVyZSAyMDI1IENlcnRpZmllZCBHZW5lcmF0aXZlIEFJIFByb2Zlc3Npb25hbCoqIHwgT3JhY2xlIOKAlCBgT0M3NTgyMzc1YCB8Cnwg8J+foyB8ICoqVWx0aW1hdGUgUkFHIEJvb3RjYW1wOiBUcmFkaXRpb25hbCDihpIgQWdlbnRpYyBTeXN0ZW1zICsgQ2xvdWQgRGVwbG95bWVudCoqIHwgS3Jpc2ggTmFpayB8Cnwg8J+UtSB8ICoqMTAwIERheXMgb2YgQ29kZTogVGhlIENvbXBsZXRlIFB5dGhvbiBQcm8gQm9vdGNhbXAqKiB8IEFuZ2VsYSBZdSDCtyBVZGVteSB8Cgo8L2Rpdj4KCjxici8+Cgo8aW1nIHNyYz0iaHR0cHM6Ly91c2VyLWltYWdlcy5naXRodWJ1c2VyY29udGVudC5jb20vNzMwOTc1NjAvMTE1ODM0NDc3LWRiYWI0NTAwLWE0NDctMTFlYi05MDhhLTEzOWE2ZWRhZWM1Yy5naWYiIHdpZHRoPSIxMDAlIj4KCjwhLS0g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIFdIQVQgSSdNIEZPQ1VTRUQgT04g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIC0tPgoKIyMg8J+UrSBDdXJyZW50bHkgRm9jdXNpbmcgT24KCmBgYArilZTilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZcK4pWRICDwn6egICBBZ2VudGljIEFJICYgTXVsdGktQWdlbnQgU3lzdGVtcyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilZEK4pWRICAgICAgRGV0ZXJtaW5pc3RpYyBMYW5nR3JhcGggc3RhdGUgZ3JhcGhzLCBhdXRvbm9tb3VzIHRvb2wtY2FsbGluZyAg4pWRCuKVkSAgICAgIG9yY2hlc3RyYXRpb24sIG1lbW9yeS1iYWNrZWQgYWdlbnQgY29vcmRpbmF0aW9uICAgICAgICAgICAgICAgIOKVkQrilaDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilaMK4pWRICDwn5W477iPICBQcm9kdWN0aW9uIEdyYXBoUkFHICYgRG9jdW1lbnQgSW50ZWxsaWdlbmNlICAgICAgICAgICAgICAgICAgICDilZEK4pWRICAgICAgU2NhbGluZyBoeWJyaWQgTmVvNGogKyBQaW5lY29uZSBwaXBlbGluZXMgZm9yIG11bHRpLWhvcCAgICAgICAg4pWRCuKVkSAgICAgIHJlYXNvbmluZyB3aXRoIENyb3NzLUVuY29kZXIgcmVyYW5raW5nICAgICAgICAgICAgICAgICAgICAgICAgIOKVkQrilaDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilaMK4pWRICDimqEgIExMTU9wcyAmIEhpZ2gtVGhyb3VnaHB1dCBTZXJ2aW5nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKVkQrilZEgICAgICBIYXJkZW5pbmcgdkxMTSBvbiBLdWJlcm5ldGVzIHdpdGggc2VtYW50aWMgY2FjaGluZywgICAgICAgICAgICDilZEK4pWRICAgICAgcHJvbXB0LWluamVjdGlvbiBndWFyZHJhaWxzLCB6ZXJvLWRvd250aW1lIEhlbG0gcGlwZWxpbmVzICAgICAg4pWRCuKVmuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVnQpgYGAKCjxici8+CgojIyDwn6SdIFdoYXQgSSdtIExvb2tpbmcgRm9yCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKfCBSb2xlIHwgRm9jdXMgfAp8Oi0tLTp8Oi0tLXwKfCDwn6egICoqQWdlbnRpYyBBSSBFbmdpbmVlcioqIHwgTGFuZ0dyYXBoIG9yY2hlc3RyYXRpb24sIGF1dG9ub21vdXMgdG9vbC1jYWxsaW5nLCBzdGF0ZWZ1bCBtdWx0aS1hZ2VudCBjb29yZGluYXRpb24gfAp8IPCflI0gKipSQUcgU3lzdGVtcyBFbmdpbmVlcioqIHwgSHlicmlkIEZBSVNTL1BpbmVjb25lICsgTmVvNGogR3JhcGhSQUcsIGZpbmUtdHVuZWQgQmktRW5jb2RlcnMsIENyb3NzLUVuY29kZXIgcmVyYW5raW5nIHwKfCDimIHvuI8gKipMTE1PcHMgRW5naW5lZXIqKiB8IHZMTE0gc2VydmluZywgS3ViZXJuZXRlcy9Eb2NrZXIgZGVwbG95bWVudHMsIFByb21ldGhldXMvR3JhZmFuYSBvYnNlcnZhYmlsaXR5IHwKfCDwn4+iICoqR2VuQUkgUGxhdGZvcm0gRW5naW5lZXIqKiB8IEZhc3RBUEkgbWljcm9zZXJ2aWNlcywgc2VtYW50aWMgY2FjaGluZywgcHJvbXB0LWluamVjdGlvbiBjbGFzc2lmaWVycywgUElJIGd1YXJkcmFpbHMgfAoKPC9kaXY+Cgo8YnIvPgoKPGltZyBzcmM9Imh0dHBzOi8vdXNlci1pbWFnZXMuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzczMDk3NTYwLzExNTgzNDQ3Ny1kYmFiNDUwMC1hNDQ3LTExZWItOTA4YS0xMzlhNmVkYWVjNWMuZ2lmIiB3aWR0aD0iMTAwJSI+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBDT05ORUNUIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAtLT4KCjxkaXYgYWxpZ249ImNlbnRlciI+CgojIyMg8J+TqyBMZXQncyBDb25uZWN0ICYgQnVpbGQgU29tZXRoaW5nIEF3ZXNvbWUKCjxhIGhyZWY9Imh0dHBzOi8vbGlua2VkaW4uY29tL2luL25pamppbC1uYXJ1bGEiPgogIDxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpbmtlZEluLUxldCdzJTIwQ29ubmVjdCEtMEE2NkMyP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1saW5rZWRpbiZsb2dvQ29sb3I9d2hpdGUiLz4KPC9hPgombmJzcDsKPGEgaHJlZj0ibWFpbHRvOm5pamppbG5hcnVsYXNAb3V0bG9vay5jb20iPgogIDxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0VtYWlsLURyb3AlMjBhJTIwTWVzc2FnZS0wMDc4RDQ/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPW1pY3Jvc29mdC1vdXRsb29rJmxvZ29Db2xvcj13aGl0ZSIvPgo8L2E+CiZuYnNwOwo8YSBocmVmPSJodHRwczovL2dpdGh1Yi5jb20vTmlqamlsLU5hcnVsYSI+CiAgPGltZyBzcmM9Imh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViLUZvbGxvdyUyME1lLTE4MTcxNz9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViJmxvZ29Db2xvcj13aGl0ZSIvPgo8L2E+Cgo8YnIvPjxici8+Cgo8aW1nIHNyYz0iaHR0cHM6Ly9xdW90ZXMtZ2l0aHViLXJlYWRtZS52ZXJjZWwuYXBwL2FwaT90eXBlPWhvcml6b250YWwmdGhlbWU9cmFkaWNhbCIgYWx0PSJEZXYgUXVvdGUiIHdpZHRoPSI4MCUiLz4KCjxici8+PGJyLz4KCi0tLQoKPHN1Yj7irZAgPGVtPiJUdXJuaW5nIHVuc3RydWN0dXJlZCBlbnRlcnByaXNlIGRhdGEgaW50byBhdXRvbm9tb3VzLCBwcm9kdWN0aW9uLWdyYWRlIGludGVsbGlnZW5jZS4iPC9lbT4g4q2QPC9zdWI+Cgo8YnIvPgoKPC9kaXY+Cgo8IS0tIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBBTklNQVRFRCBGT09URVIgV0FWRSDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgLS0+CjxpbWcgd2lkdGg9IjEwMCUiIHNyYz0iaHR0cHM6Ly9jYXBzdWxlLXJlbmRlci52ZXJjZWwuYXBwL2FwaT90eXBlPXdhdmluZyZjb2xvcj1ncmFkaWVudCZjdXN0b21Db2xvckxpc3Q9NiwxMSwyMCZoZWlnaHQ9MTIwJnNlY3Rpb249Zm9vdGVyIi8+Cg==
+<div align="center">
+
+<!-- ═══════════════════ ANIMATED WAVE HEADER ═══════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nijjil%20Narula&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Engineer%20%E2%80%A2%20RAG%20Architect%20%E2%80%A2%20LLMOps&descAlignY=54&descSize=18"/>
+
+<!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=700&lines=🤖+Building+Production+RAG+%26+GraphRAG+Systems;🧠+LangGraph+Agentic+AI+Architect;⚡+vLLM+%2B+Kubernetes+%2B+LLMOps+Engineer;🔥+Turning+Data+into+Autonomous+Intelligence;🚀+Groq+%7C+Gemini+%7C+OpenAI+%7C+Pinecone+%7C+Neo4j" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- ═══════════════════ BADGES ROW ═══════════════════ -->
+<p>
+  <a href="https://linkedin.com/in/nijjil-narula">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:nijjilnarulas@outlook.com">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Nijjil-Narula">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Nijjil-Narula&style=for-the-badge&color=blueviolet&label=Profile+Views"/>
+  <img src="https://img.shields.io/github/followers/Nijjil-Narula?style=for-the-badge&logo=github&logoColor=white&color=ff69b4&label=Followers"/>
+</p>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<table align="center" border="0">
+<tr>
+<td width="55%" valign="top">
+
+### 👾 About Me
+
+```python
+class NijjilNarula:
+    name     = "Nijjil Narula"
+    role     = "AI/ML Engineer"
+    location = "Delhi, India 🇮🇳"
+    open_to  = "Full-time Roles · Remote OK"
+
+    stack = {
+        "agentic_ai"  : ["LangGraph", "LangChain", "vLLM"],
+        "rag_systems" : ["Pinecone", "FAISS", "Neo4j"],
+        "llms"        : ["Groq LLaMA", "Gemini", "GPT"],
+        "mlops"       : ["Kubernetes", "Docker", "Helm"],
+        "observability": ["Prometheus", "Grafana", "LangSmith"],
+    }
+
+    fun_fact = "I turn unstructured chaos → knowledge graphs 🕸️"
+```
+
+</td>
+<td width="45%" valign="top" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
+
+> 🎯 **Open to Opportunities**
+> AI/ML · GenAI · LLMOps roles
+> Delhi, India · Remote Welcome
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<br/>
+
+<div align="center">
+
+### 🏆 GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=Nijjil-Narula&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nijjil-Narula&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=F97316&text_color=E2E8F0&rank_icon=percentile&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nijjil-Narula&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E2E8F0&langs_count=8" width="49%" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nijjil-Narula&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=F97316&currStreakLabel=A855F7&sideLabels=E2E8F0&dates=6B7280" width="70%" alt="GitHub Streak"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nijjil-Narula&bg_color=0D1117&color=A855F7&line=F97316&point=EC4899&area=true&area_color=A855F7&hide_border=true&custom_title=Nijjil's%20Contribution%20Timeline" width="98%" alt="Activity Graph"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🐍 Contributions Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake.svg">
+  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/Nijjil-Narula/Nijjil-Narula/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<div align="center">
+
+### 🛠️ Tech Arsenal
+
+**🤖 AI · LLMs · Agentic Frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/🕸️_LangGraph-7C3AED?style=for-the-badge)
+![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge&logoColor=black)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![vLLM](https://img.shields.io/badge/⚡_vLLM-6366F1?style=for-the-badge)
+
+**🗄️ Vector DBs · Knowledge Graphs · Search**
+
+![Pinecone](https://img.shields.io/badge/🌲_Pinecone-00B786?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**🚀 APIs · Backends · Frontend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**☁️ MLOps · Cloud · DevOps**
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🌟 Featured Projects
+
+<div align="center">
+
+| 🏥 [**Healix-AI**](https://github.com/Nijjil-Narula/Healix-AI) | 🚨 [**Incident Copilot**](https://github.com/Nijjil-Narula/incident-copilot) |
+|:---:|:---:|
+| Privacy-preserving clinical diagnostic assistant | Production DevOps incident response copilot |
+| `Groq LLaMA 3.3` · `Pinecone` · `LangChain` · `Flask` · `AWS EC2` | `Gemini 3.5` · `FAISS` · `FastAPI` · `Redis` · `LangSmith` |
+| [![Healix](https://img.shields.io/badge/🔗_View_Repo-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/Healix-AI) | [![Copilot](https://img.shields.io/badge/🔗_View_Repo-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/incident-copilot) |
+
+| 🛡️ [**KAVACH-RAG**](https://github.com/Nijjil-Narula/KAVACH-RAG) | 🔍 [**Semantic Search Engine**](https://github.com/Nijjil-Narula/Domain-Specific-Semantic-Search---Document-Ranking-Engine) |
+|:---:|:---:|
+| Production-grade cybersecurity RAG pipeline | Domain-specific semantic search & document ranking |
+| `Python` · `RAG` · `Cybersecurity` · `LLM` | `Bi-Encoders` · `Cross-Encoder` · `FAISS` · `0.91 NDCG@10` |
+| [![KAVACH](https://img.shields.io/badge/🔗_View_Repo-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/KAVACH-RAG) | [![Search](https://img.shields.io/badge/🔗_View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nijjil-Narula/Domain-Specific-Semantic-Search---Document-Ranking-Engine) |
+
+</div>
+
+<br/>
+
+## ⚙️ Engineering Highlights
+
+<details>
+<summary>🚀 &nbsp;<strong>High-Concurrency LLM Infrastructure</strong> &nbsp;—&nbsp; 12+ zero-downtime Helm releases / week</summary>
+<br/>
+
+Architected Kubernetes-deployed AI gateways serving local open-source LLMs via **vLLM (PagedAttention)** with SLA-aware load balancing, **Redis semantic caching**, local PyTorch prompt-injection classifiers, PII masking, and **Prometheus/Grafana** observability telemetry — shipping **12+ zero-downtime Helm releases/week** via GitHub Actions CI/CD.
+
+</details>
+
+<details>
+<summary>🕸️ &nbsp;<strong>Multi-Hop GraphRAG Orchestration</strong> &nbsp;—&nbsp; 35% precision gain · 8,500+ triples · 1,200+ PDF pages</summary>
+<br/>
+
+Engineered hybrid knowledge systems combining **Neo4j Knowledge Graphs** and **Pinecone vector stores** orchestrated via **LangGraph**, extracting **8,500+ entity-relation triples** from **1,200+ PDF pages** — boosting multi-step reasoning precision by **35%** over standard RAG baselines.
+
+</details>
+
+<details>
+<summary>⚡ &nbsp;<strong>Sub-200ms Semantic Retrieval</strong> &nbsp;—&nbsp; 0.91 NDCG@10 · 42% latency reduction · 500K+ docs</summary>
+<br/>
+
+Fine-tuned transformer **Bi-Encoders** (Multiple Negatives Ranking Loss) achieving **0.91 NDCG@10**, paired with memory-mapped **FAISS indexes** and **Cross-Encoder rerankers** — cutting lookup latency by **42%** to **sub-200ms p95** across a **500K+ document** corpus.
+
+</details>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🎓 Education & Certifications
+
+<div align="center">
+
+| 🎓 Degree | 🏫 Institution | 📅 Period | ⭐ GPA |
+|:---:|:---:|:---:|:---:|
+| **BCA — Computer Applications** | Vivekananda Institute of Professional Studies (VIPS), Delhi | 2023 – 2026 | **7.4 / 10** |
+
+</div>
+
+<br/>
+
+**📜 Certifications**
+
+<div align="center">
+
+| Badge | Certification | Issuer |
+|:---:|:---|:---|
+| 🟠 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | Oracle — `OC7582375` |
+| 🟣 | **Ultimate RAG Bootcamp: Traditional → Agentic Systems + Cloud Deployment** | Krish Naik |
+| 🔵 | **100 Days of Code: The Complete Python Pro Bootcamp** | Angela Yu · Udemy |
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🔭 Currently Focusing On
+
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║  🧠  Agentic AI & Multi-Agent Systems                               ║
+║      Deterministic LangGraph state graphs, autonomous tool-calling  ║
+║      orchestration, memory-backed agent coordination                ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  🕸️  Production GraphRAG & Document Intelligence                    ║
+║      Scaling hybrid Neo4j + Pinecone pipelines for multi-hop        ║
+║      reasoning with Cross-Encoder reranking                         ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  ⚡  LLMOps & High-Throughput Serving                               ║
+║      Hardening vLLM on Kubernetes with semantic caching,            ║
+║      prompt-injection guardrails, zero-downtime Helm pipelines      ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+<br/>
+
+## 🤝 What I'm Looking For
+
+<div align="center">
+
+| Role | Focus |
+|:---:|:---|
+| 🧠 **Agentic AI Engineer** | LangGraph orchestration, autonomous tool-calling, stateful multi-agent coordination |
+| 🔍 **RAG Systems Engineer** | Hybrid FAISS/Pinecone + Neo4j GraphRAG, fine-tuned Bi-Encoders, Cross-Encoder reranking |
+| ☁️ **LLMOps Engineer** | vLLM serving, Kubernetes/Docker deployments, Prometheus/Grafana observability |
+| 🏢 **GenAI Platform Engineer** | FastAPI microservices, semantic caching, prompt-injection classifiers, PII guardrails |
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<div align="center">
+
+### 📫 Let's Connect & Build Something Awesome
+
+<a href="https://linkedin.com/in/nijjil-narula">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect!-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:nijjilnarulas@outlook.com">
+  <img src="https://img.shields.io/badge/Email-Drop%20a%20Message-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/Nijjil-Narula">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" width="80%"/>
+
+<br/><br/>
+
+---
+
+<sub>⭐ <em>"Turning unstructured enterprise data into autonomous, production-grade intelligence."</em> ⭐</sub>
+
+<br/>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
