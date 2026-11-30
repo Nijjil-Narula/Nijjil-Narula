@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 42" width="600" height="42" fill="none">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#3B4D6B"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <clipPath id="c1">
+      <rect x="64" y="0" width="0" height="42">
+        <animate attributeName="width"
+                 values="0;430;430;0;0"
+                 keyTimes="0;0.10;0.23;0.25;1"
+                 dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c2">
+      <rect x="64" y="0" width="0" height="42">
+        <animate attributeName="width"
+                 values="0;0;430;430;0;0"
+                 keyTimes="0;0.25;0.35;0.48;0.50;1"
+                 dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c3">
+      <rect x="64" y="0" width="0" height="42">
+        <animate attributeName="width"
+                 values="0;0;430;430;0;0"
+                 keyTimes="0;0.50;0.60;0.73;0.75;1"
+                 dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c4">
+      <rect x="64" y="0" width="0" height="42">
+        <animate attributeName="width"
+                 values="0;0;430;430;0"
+                 keyTimes="0;0.75;0.85;0.98;1"
+                 dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Pill Frame -->
+  <rect x="1" y="1" width="598" height="40" rx="20" fill="#0F141D" stroke="url(#termBorder)" stroke-width="1"/>
+
+  <!-- Live Prompt Marker -->
+  <circle cx="28" cy="21" r="3.2" fill="#6EE7B7">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="25.5" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#93C5FD">&gt;</text>
+
+  <!-- Cycling Terminal Strings -->
+  <text x="66" y="25.5" clip-path="url(#c1)" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.2" fill="#E2E8F0">
+    Building Production RAG &amp; GraphRAG Pipelines
+  </text>
+  <text x="66" y="25.5" clip-path="url(#c2)" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.2" fill="#E2E8F0">
+    Orchestrating Multi-Agent LangGraph Workflows
+  </text>
+  <text x="66" y="25.5" clip-path="url(#c3)" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.2" fill="#E2E8F0">
+    Serving High-Throughput vLLM on Kubernetes
+  </text>
+  <text x="66" y="25.5" clip-path="url(#c4)" font-family="'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.2" fill="#E2E8F0">
+    Shipping Grounded, Guardrailed Enterprise AI
+  </text>
+
+  <!-- Tracking Blinking Cursor -->
+  <rect x="66" y="12.5" width="7.5" height="16.5" rx="1.5" fill="#93C5FD">
+    <animate attributeName="x"
+             values="66;440;440;66;66;448;448;66;66;426;426;66;66;438;438;66"
+             keyTimes="0;0.10;0.23;0.25;0.25;0.35;0.48;0.50;0.50;0.60;0.73;0.75;0.75;0.85;0.98;1"
+             dur="16s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.95;0.1;0.95" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
