@@ -129,17 +129,17 @@ class NijjilNarula:
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nijjil-Narula&theme=tokyonight" width="96%" alt="Profile Summary & Activity"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nijjil-Narula&bg_color=0F141D&title_color=93C5FD&text_color=CBD5E1&icon_color=6EE7B7&chart_color=93C5FD&border_color=262D3A&hide_border=false" width="97%" alt="Profile Summary & Activity"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nijjil-Narula&show_icons=true&hide_border=false&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A" width="48%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nijjil-Narula&layout=compact&hide_border=false&bg_color=0F141D&title_color=93C5FD&text_color=CBD5E1&border_color=262D3A&langs_count=8" width="48%" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Nijjil-Narula&show_icons=true&hide_border=false&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A&border_radius=5" width="48%" alt="GitHub Stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nijjil-Narula&hide_border=false&card_width=467&card_height=195&border_radius=5&background=0F141D&border=262D3A&stroke=262D3A&ring=93C5FD&fire=6EE7B7&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=93C5FD&sideLabels=93C5FD&dates=64748B" width="48%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nijjil-Narula&hide_border=false&background=0F141D&border=262D3A&ring=93C5FD&fire=6EE7B7&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=93C5FD&sideLabels=A5B4FC&dates=64748B" width="48%" alt="GitHub Streak"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nijjil-Narula&theme=tokyonight&utcOffset=5.5" width="48%" alt="Productive Time (IST)"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nijjil-Narula&bg_color=0F141D&title_color=93C5FD&text_color=CBD5E1&icon_color=6EE7B7&chart_color=93C5FD&border_color=262D3A&hide_border=false" width="48%" alt="Top Languages by Repo"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nijjil-Narula&utcOffset=5.5&bg_color=0F141D&title_color=93C5FD&text_color=CBD5E1&icon_color=6EE7B7&chart_color=93C5FD&border_color=262D3A&hide_border=false" width="48%" alt="Productive Time (IST)"/>
 
 </div>
 
@@ -155,13 +155,13 @@ class NijjilNarula:
 
 <br/>
 
-<a href="https://github.com/Nijjil-Narula/Healix-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=Healix-AI&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A" width="48%" alt="Healix-AI"/></a>
-<a href="https://github.com/Nijjil-Narula/incident-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=incident-copilot&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A" width="48%" alt="Incident Copilot"/></a>
+<a href="https://github.com/Nijjil-Narula/Healix-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=Healix-AI&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A&border_radius=5" width="48%" alt="Healix-AI"/></a>
+<a href="https://github.com/Nijjil-Narula/incident-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=incident-copilot&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A&border_radius=5" width="48%" alt="Incident Copilot"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/Nijjil-Narula/KAVACH-RAG"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=KAVACH-RAG&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A" width="48%" alt="KAVACH-RAG"/></a>
-<a href="https://github.com/Nijjil-Narula/offer-desk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=offer-desk&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A" width="48%" alt="Offer Desk"/></a>
+<a href="https://github.com/Nijjil-Narula/KAVACH-RAG"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=KAVACH-RAG&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A&border_radius=5" width="48%" alt="KAVACH-RAG"/></a>
+<a href="https://github.com/Nijjil-Narula/offer-desk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nijjil-Narula&repo=offer-desk&bg_color=0F141D&title_color=93C5FD&icon_color=6EE7B7&text_color=CBD5E1&border_color=262D3A&border_radius=5" width="48%" alt="Offer Desk"/></a>
 
 <br/><br/>
 
@@ -298,7 +298,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" width="76%"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Quote" width="76%"/>
 
 </div>
 
